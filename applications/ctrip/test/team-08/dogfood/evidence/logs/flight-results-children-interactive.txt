@@ -1,0 +1,48 @@
+- link "Skip to content" [ref=e135]
+- navigation "Global navigation" [ref=e644]
+  - link "Ctrip Travel" [ref=e650]
+  - searchbox "Search" [ref=e674]
+  - button "Flights" [expanded=false, ref=e675]
+  - button "More services" [expanded=false, ref=e676]
+  - button "My account" [expanded=false, ref=e677]
+- link "Home" [ref=e645]
+- heading "Flight results" [level=1, ref=e646]
+- region "Search criteria" [ref=e647]
+  - textbox "Origin" [ref=e651]: Chengdu
+  - textbox "Destination" [ref=e652]: Guangzhou
+  - textbox "Departure date" [ref=e653]: 2026-07-21
+  - combobox "Cabin class" [expanded=false, ref=e654]: Economy
+    - option "Economy" [selected, ref=e681]
+    - option "Business" [ref=e682]
+    - option "First" [ref=e683]
+  - button "Update results" [ref=e655]
+  - button "Search flights" [ref=e656]
+- region "Date bar" [ref=e648]
+  - button "2026-07-19" [ref=e657]
+  - button "2026-07-20" [ref=e658]
+  - button "2026-07-21" [ref=e659]
+  - button "2026-07-22" [ref=e660]
+  - button "2026-07-23" [ref=e661]
+  - button "2026-07-24" [ref=e662]
+  - button "More dates" [ref=e663]
+  - button "Next week" [ref=e664]
+- heading "Filter flights" [level=2, ref=e665]
+- heading "STOPS" [level=3, ref=e666]
+- checkbox "Nonstop only" [checked=false, ref=e667]
+- heading "AIRLINE" [level=3, ref=e668]
+- combobox "Airline" [expanded=false, ref=e669]: All airlines
+  - option "All airlines" [selected, ref=e684]
+  - option "China Southern" [ref=e685]
+  - option "China Eastern" [ref=e686]
+  - option "Other airline" [ref=e687]
+- heading "SORT BY" [level=3, ref=e670]
+- button "Price: low to high" [ref=e671]
+- button "On-time: high to low" [ref=e672]
+- button "Departure: earliest first" [ref=e673]
+- region "Flight list" [ref=e649]
+  - listitem "Flight CZ3401" [level=1, ref=e678]
+    - button "Show fares" [ref=e688] hint="in:CZ3401 China Southern 11:00 13:40 Chengdu → G"
+  - listitem "Flight JD5162" [level=1, ref=e679]
+    - button "Show fares" [ref=e689] hint="in:JD5162 Other airline 09:00 11:40 Chengdu → Gu"
+  - listitem "Flight MU5234" [level=1, ref=e680]
+    - button "Show fares" [ref=e690] hint="in:MU5234 Other airline 07:30 10:10 Chengdu → Gu"

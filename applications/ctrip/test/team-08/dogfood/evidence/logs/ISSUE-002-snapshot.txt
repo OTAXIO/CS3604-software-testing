@@ -1,0 +1,82 @@
+- link "Skip to content" [ref=e3093]
+- generic
+  - banner
+    - navigation "Global navigation" [ref=e4115]
+      - link "Ctrip Travel" [ref=e4121]
+        - StaticText "Ctrip Travel"
+      - generic
+        - StaticText "⌕"
+        - searchbox "Search" [ref=e4149]
+      - button "Flights" [expanded=false, ref=e4150]
+      - button "More services" [expanded=false, ref=e4151]
+      - link "Log in and Register" [ref=e4122]
+      - link "Log in" [ref=e4123]
+      - link "Register" [ref=e4124]
+  - main
+    - link "Home" [ref=e4116]
+    - StaticText "Flight results"
+    - heading "Flight results" [level=1, ref=e4117]
+    - paragraph
+      - StaticText "Chengdu to Guangzhou · 2026-07-18 · Economy"
+    - region "Search criteria" [ref=e4118]
+      - LabelText
+        - StaticText "Origin"
+      - textbox "Origin" [ref=e4125]: Chengdu
+        - StaticText "Chengdu"
+      - LabelText
+        - StaticText "Destination"
+      - textbox "Destination" [ref=e4126]: Guangzhou
+        - StaticText "Guangzhou"
+      - LabelText
+        - StaticText "Departure date"
+      - textbox "Departure date" [ref=e4127]: 2026-07-18
+        - StaticText "2026-07-18"
+      - LabelText
+        - StaticText "Cabin class"
+      - combobox "Cabin class" [expanded=false, ref=e4128]: Economy
+        - MenuListPopup
+          - option "Economy" [selected, ref=e4154]
+          - option "Business" [ref=e4155]
+          - option "First" [ref=e4156]
+      - button "Update results" [ref=e4129]
+      - button "Search flights" [ref=e4130]
+    - region "Date bar" [ref=e4119]
+      - button "2026-07-19" [ref=e4131]
+      - button "2026-07-20" [ref=e4132]
+      - button "2026-07-21" [ref=e4133]
+      - button "2026-07-22" [ref=e4134]
+      - button "2026-07-23" [ref=e4135]
+      - button "2026-07-24" [ref=e4136]
+      - button "2026-07-18" [ref=e4137]
+      - button "More dates" [ref=e4138]
+      - button "Next week" [ref=e4139]
+    - complementary "Filters"
+      - heading "Filter flights" [level=2, ref=e4140]
+      - heading "STOPS" [level=3, ref=e4141]
+      - checkbox "Nonstop only" [checked=false, ref=e4142]
+      - heading "AIRLINE" [level=3, ref=e4143]
+      - LabelText
+        - StaticText "Airline"
+      - combobox "Airline" [expanded=false, ref=e4144]: All airlines
+        - MenuListPopup
+          - option "All airlines" [selected, ref=e4157]
+          - option "China Southern" [ref=e4158]
+          - option "China Eastern" [ref=e4159]
+          - option "Other airline" [ref=e4160]
+      - heading "SORT BY" [level=3, ref=e4145]
+      - button "Price: low to high" [ref=e4146]
+      - button "On-time: high to low" [ref=e4147]
+      - button "Departure: earliest first" [ref=e4148]
+      - paragraph
+        - StaticText "Time and airport filters are available in the full search experience."
+    - region "Flight list" [ref=e4120]
+      - generic
+        - heading "No flights found" [level=2, ref=e4152]
+        - paragraph
+          - StaticText "Try another route or date. The published schedule has no matching flight."
+        - button "Modify search" [ref=e4153]
+  - contentinfo
+    - strong
+      - StaticText "Ctrip Travel"
+    - StaticText "Flights · Orders · Traveler information · Airport guidance"
+    - StaticText "Business date 2026-07-19 · Times shown in Asia/Shanghai"

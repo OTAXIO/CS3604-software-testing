@@ -1,0 +1,55 @@
+- link "Skip to content" [ref=e2640]
+- generic
+  - banner
+    - navigation "Global navigation" [ref=e2641]
+      - link "Ctrip Travel" [ref=e2645]
+        - StaticText "Ctrip Travel"
+      - generic
+        - StaticText "⌕"
+        - searchbox "Search" [ref=e2648]
+      - button "Flights" [expanded=false, ref=e2649]
+      - button "More services" [expanded=false, ref=e2650]
+      - button "My account" [expanded=false, ref=e2651]
+  - main
+    - link "Home" [ref=e2642]
+    - link "Personal center" [ref=e2643]
+    - StaticText "Contacts"
+    - heading "Contacts" [level=1, ref=e2644]
+    - generic
+      - generic
+        - LabelText
+          - StaticText "Contact name"
+        - textbox "Contact name" [ref=e2652]
+        - button "Search contacts" [ref=e2653]
+      - button "Add contact" [ref=e2646]
+      - region "Contact list" [ref=e2647]
+        - heading "Contact list" [level=2, ref=e2654]
+        - button "Delete selected" [ref=e2655]
+        - list
+          - listitem "Record Dogfood Contact One" [level=1, ref=e2656]
+            - checkbox "Dogfood Contact One" [checked=true, ref=e2658]
+            - generic
+              - StaticText "Dogfood Contact One Default"
+            - generic
+              - StaticText "13800000017 · dogfood.contact@example.com"
+            - button "Delete" [ref=e2659] hint="in:Dogfood Contact One Default 13800000017 · dog"
+          - listitem "Record Dogfood Contact Two" [level=1, ref=e2657]
+            - checkbox "Dogfood Contact Two" [checked=true, ref=e2660]
+            - generic
+              - StaticText "Dogfood Contact Two Default"
+            - generic
+              - StaticText "13800000018 · dogfood.two@example.com"
+            - button "Delete" [ref=e2661] hint="in:Dogfood Contact Two Default 13800000018 · dog"
+  - contentinfo
+    - strong
+      - StaticText "Ctrip Travel"
+    - StaticText "Flights · Orders · Traveler information · Airport guidance"
+    - StaticText "Business date 2026-07-19 · Times shown in Asia/Shanghai"
+- dialog "Delete contacts"
+  - heading "Delete contacts" [level=2, ref=e2664]
+  - button "Close dialog" [ref=e2665]
+    - StaticText "×"
+  - paragraph
+    - StaticText "Delete contacts will update this account's saved travel information. This action cannot be undone."
+  - button "Keep contact" [ref=e2666]
+  - button "Confirm deletion" [ref=e2667]

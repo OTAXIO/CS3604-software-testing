@@ -1,0 +1,50 @@
+- link "Skip to content" [ref=e3093]
+- generic
+  - banner
+    - navigation "Global navigation" [ref=e3368]
+      - link "Ctrip Travel" [ref=e3371]
+        - StaticText "Ctrip Travel"
+      - generic
+        - StaticText "⌕"
+        - searchbox "Search" [ref=e3375]
+      - button "Flights" [expanded=false, ref=e3376]
+      - button "More services" [expanded=false, ref=e3377]
+      - link "Log in and Register" [ref=e3372]
+      - link "Log in" [ref=e3373]
+      - link "Register" [ref=e3374]
+  - main
+    - link "Airport guide" [ref=e3369]
+    - StaticText "Beijing Capital Airport"
+    - heading "Beijing Capital Airport" [level=1, ref=e3370]
+    - paragraph
+      - StaticText "Beijing · Airport information"
+    - generic
+      - tablist "Airport information"
+        - tab "Overview" [ref=e3378]
+        - tab "Transportation" [selected, ref=e3379]
+        - tab "Phone numbers" [ref=e3380]
+      - region "City buses" [ref=e3385]
+        - heading "City buses" [level=2, ref=e3386]
+        - heading "Fangzhuang line" [level=3, ref=e3387]
+        - StaticText "Stop: "
+        - strong
+          - StaticText "Fangzhuang"
+        - StaticText "First service "
+        - strong
+          - StaticText "06:00"
+        - StaticText "Last service "
+        - strong
+          - StaticText "21:00"
+        - StaticText "Headway "
+        - strong
+          - StaticText "30 minutes"
+      - generic
+        - strong
+          - StaticText "More ways into the city"
+        - paragraph
+          - StaticText "Rail connections, airport shuttles and taxis are also available from the arrivals level. Follow the ground transport signs."
+  - contentinfo
+    - strong
+      - StaticText "Ctrip Travel"
+    - StaticText "Flights · Orders · Traveler information · Airport guidance"
+    - StaticText "Business date 2026-07-19 · Times shown in Asia/Shanghai"

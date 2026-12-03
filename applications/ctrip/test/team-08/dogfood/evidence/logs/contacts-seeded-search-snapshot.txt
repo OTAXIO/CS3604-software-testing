@@ -1,0 +1,41 @@
+- link "Skip to content" [ref=e3093]
+- generic
+  - banner
+    - navigation "Global navigation" [ref=e4424]
+      - link "Ctrip Travel" [ref=e4428]
+        - StaticText "Ctrip Travel"
+      - generic
+        - StaticText "⌕"
+        - searchbox "Search" [ref=e4431]
+      - button "Flights" [expanded=false, ref=e4432]
+      - button "More services" [expanded=false, ref=e4433]
+      - button "My account" [expanded=false, ref=e4434]
+  - main
+    - link "Home" [ref=e4425]
+    - link "Personal center" [ref=e4426]
+    - StaticText "Contacts"
+    - heading "Contacts" [level=1, ref=e4427]
+    - generic
+      - generic
+        - LabelText
+          - StaticText "Contact name"
+        - textbox "Contact name" [ref=e4435]: Zhang San
+          - StaticText "Zhang San"
+        - button "Search contacts" [ref=e4436]
+      - button "Add contact" [ref=e4429]
+      - region "Contact list" [ref=e4430]
+        - heading "Contact list" [level=2, ref=e4437]
+        - button "Delete selected" [ref=e4438]
+        - list
+          - listitem "Record Zhang San" [level=1, ref=e4439]
+            - checkbox "Zhang San" [checked=false, ref=e4440]
+            - generic
+              - StaticText "Zhang San Default"
+            - generic
+              - StaticText "13800000021 · zhang.san@example.com"
+            - button "Delete" [ref=e4441]
+  - contentinfo
+    - strong
+      - StaticText "Ctrip Travel"
+    - StaticText "Flights · Orders · Traveler information · Airport guidance"
+    - StaticText "Business date 2026-07-19 · Times shown in Asia/Shanghai"

@@ -1,0 +1,38 @@
+- link "Skip to content" [ref=e1892]
+- generic
+  - banner
+    - navigation "Global navigation" [ref=e1937]
+      - link "Ctrip Travel" [ref=e1941]
+        - StaticText "Ctrip Travel"
+      - generic
+        - StaticText "⌕"
+        - searchbox "Search" [ref=e1946]
+      - button "Flights" [expanded=false, ref=e1947]
+      - button "More services" [expanded=false, ref=e1948]
+      - button "My account" [expanded=false, ref=e1949]
+  - main
+    - link "Home" [ref=e1938]
+    - link "Personal center" [ref=e1939]
+    - StaticText "Travelers"
+    - heading "Travelers" [level=1, ref=e1940]
+    - generic
+      - LabelText
+        - StaticText "Traveler name"
+      - textbox "Traveler name" [ref=e1942]
+      - button "Search travelers" [ref=e1943]
+      - button "Add traveler" [ref=e1944]
+      - region "Traveler list" [ref=e1945]
+        - heading "Traveler list" [level=2, ref=e1950]
+        - button "Delete selected" [ref=e1951]
+        - list
+          - listitem "Record Li Si" [level=1, ref=e1952]
+            - checkbox "Li Si" [checked=false, ref=e1953]
+            - StaticText "Li Si"
+            - StaticText "ID"
+            - button "Edit" [ref=e1954]
+            - button "Delete" [ref=e1955]
+  - contentinfo
+    - strong
+      - StaticText "Ctrip Travel"
+    - StaticText "Flights · Orders · Traveler information · Airport guidance"
+    - StaticText "Business date 2026-07-19 · Times shown in Asia/Shanghai"

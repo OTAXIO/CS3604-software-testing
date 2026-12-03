@@ -1,0 +1,52 @@
+- link "Skip to content" [ref=e2749]
+- generic
+  - banner
+    - navigation "Global navigation" [ref=e2750]
+      - link "Ctrip Travel" [ref=e2754]
+        - StaticText "Ctrip Travel"
+      - generic
+        - StaticText "⌕"
+        - searchbox "Search" [ref=e2759]
+      - button "Flights" [expanded=false, ref=e2760]
+      - button "More services" [expanded=false, ref=e2761]
+      - button "My account" [expanded=false, ref=e2762]
+  - main
+    - link "Home" [ref=e2751]
+    - link "Personal center" [ref=e2752]
+    - StaticText "Invoice titles"
+    - heading "Invoice titles" [level=1, ref=e2753]
+    - generic
+      - LabelText
+        - StaticText "Search invoice titles"
+      - textbox "Search invoice titles" [ref=e2755]
+      - button "Search" [ref=e2756]
+      - button "Add invoice title" [ref=e2757]
+      - region "Invoice title list" [ref=e2758]
+        - heading "Invoice title list" [level=2, ref=e2763]
+        - button "Delete selected" [ref=e2764]
+        - list
+          - listitem "Record Dogfood Invoice One" [level=1, ref=e2765]
+            - checkbox "Dogfood Invoice One" [checked=true, ref=e2767]
+            - StaticText "Dogfood Invoice One"
+            - generic
+              - StaticText "Company · Taxpayer ID 91310000123456789B"
+            - button "Delete" [ref=e2768] hint="in:Dogfood Invoice One Company · Taxpayer ID 913"
+          - listitem "Record Dogfood Invoice Two" [level=1, ref=e2766]
+            - checkbox "Dogfood Invoice Two" [checked=true, ref=e2769]
+            - StaticText "Dogfood Invoice Two"
+            - generic
+              - StaticText "Company · Taxpayer ID 91310000123456789C"
+            - button "Delete" [ref=e2770] hint="in:Dogfood Invoice Two Company · Taxpayer ID 913"
+  - contentinfo
+    - strong
+      - StaticText "Ctrip Travel"
+    - StaticText "Flights · Orders · Traveler information · Airport guidance"
+    - StaticText "Business date 2026-07-19 · Times shown in Asia/Shanghai"
+- dialog "Delete invoice titles"
+  - heading "Delete invoice titles" [level=2, ref=e2771]
+  - button "Close dialog" [ref=e2772]
+    - StaticText "×"
+  - paragraph
+    - StaticText "Delete invoice titles will update this account's saved travel information. This action cannot be undone."
+  - button "Keep invoice title" [ref=e2773]
+  - button "Confirm deletion" [ref=e2774]

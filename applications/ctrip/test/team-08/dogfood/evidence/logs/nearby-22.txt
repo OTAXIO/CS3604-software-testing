@@ -1,0 +1,4 @@
+  - textbox "Departure date" [ref=e1030]: 2026-07-22
+- checkbox "Nonstop only" [checked=false, ref=e1044]
+- combobox "Airline" [expanded=false, ref=e1046]: All airlines
+  - listitem "Flight CZ3401" [level=1, ref=e1055]

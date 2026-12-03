@@ -1,0 +1,41 @@
+- link "Skip to content" [ref=e3093]
+- generic
+  - banner
+    - navigation "Global navigation" [ref=e3183]
+      - link "Ctrip Travel" [ref=e3187]
+        - StaticText "Ctrip Travel"
+      - generic
+        - StaticText "⌕"
+        - searchbox "Search" [ref=e3189]
+      - button "Flights" [expanded=false, ref=e3190]
+      - button "More services" [expanded=false, ref=e3191]
+      - button "My account" [expanded=false, ref=e3192]
+  - main
+    - link "Home" [ref=e3184]
+    - StaticText "Reimbursement vouchers"
+    - heading "Reimbursement vouchers" [level=1, ref=e3185]
+    - paragraph
+      - StaticText "Reimbursement document services for eligible paid flight orders."
+    - region "Issuance rules" [ref=e3186]
+      - heading "Issuance rules" [level=2, ref=e3188]
+      - paragraph
+        - StaticText "Vouchers are available for eligible paid orders within 365 days of payment. Paid, completed orders can be issued automatically after travel. Issuance rules and processing are shown here for reference."
+    - generic
+      - tablist "Voucher lifecycle"
+        - tab "Pending" [ref=e3193]
+        - tab "In progress" [ref=e3194]
+        - tab "Completed" [selected, ref=e3195]
+      - region "Completed vouchers" [ref=e3200]
+        - heading "Completed vouchers" [level=2, ref=e3201]
+        - article
+          - StaticText "CTRIP20260718004"
+          - StaticText "JD5162 · Chengdu → Guangzhou"
+          - generic
+            - StaticText "Paid 2026-07-18"
+          - StaticText "Voucher issued"
+          - StaticText "Issued voucher"
+  - contentinfo
+    - strong
+      - StaticText "Ctrip Travel"
+    - StaticText "Flights · Orders · Traveler information · Airport guidance"
+    - StaticText "Business date 2026-07-19 · Times shown in Asia/Shanghai"

@@ -1,0 +1,50 @@
+✓ Done
+- tab "Pending payment" [selected, ref=e1773]
+  - listitem "Record CTRIP20260721001" [level=1, ref=e1783]
+    - button "Pay now" [ref=e1784]
+✓ Done
+- tab "Not traveled" [selected, ref=e1772]
+  - listitem "Record CTRIP20260722002" [level=1, ref=e1787]
+✓ Done
+- tab "Pending review" [selected, ref=e1774]
+  - listitem "Record CTRIP20260718003" [level=1, ref=e1790]
+✓ Done
+- tab "All orders" [selected, ref=e1771]
+  - listitem "Record CTRIP20260718003" [level=1, ref=e1793]
+  - listitem "Record CTRIP20260722002" [level=1, ref=e1794]
+  - listitem "Record CTRIP20260721001" [level=1, ref=e1795]
+    - button "Pay now" [ref=e1798]
+✓ Done
+✓ Done
+  - listitem "Record CTRIP20260721001" [level=1, ref=e1801]
+✓ Done
+Order details
+- link "Skip to content" [ref=e1719]
+- navigation "Global navigation" [ref=e1805]
+  - link "Ctrip Travel" [ref=e1809]
+  - searchbox "Search" [ref=e1814]
+  - button "Flights" [expanded=false, ref=e1815]
+  - button "More services" [expanded=false, ref=e1816]
+  - button "My account" [expanded=false, ref=e1817]
+- link "Orders" [ref=e1806]
+- heading "Order details" [level=1, ref=e1807]
+- region "Flight itinerary" [ref=e1808]
+  - heading "Flight itinerary" [level=2, ref=e1810]
+  - button "Refund and change rules" [ref=e1811]
+- heading "Passengers and contact" [level=2, ref=e1812]
+- region "Payment status" [ref=e1813]
+  - heading "Payment status" [level=2, ref=e1818]
+  - button "Pay now" [ref=e1819]
+  - button "Cancel order" [ref=e1820]
+          - timer "Time remaining"
+            - StaticText "23:49:49"
+        - button "Pay now" [ref=e1819]
+        - button "Cancel order" [ref=e1820]
+          - timer "Time remaining"
+            - StaticText "23:49:48"
+        - button "Pay now" [ref=e1819]
+        - button "Cancel order" [ref=e1820]
+✓ Done
+      - button "Refund and change rules" [ref=e1811]
+            - StaticText "Refund fee: ¥100"
+          - StaticText "Changes allowed before departure."

@@ -1,0 +1,38 @@
+- link "Skip to content" [ref=e135]
+- generic
+  - banner
+    - navigation "Global navigation" [ref=e155]
+      - link "Ctrip Travel" [ref=e156]
+        - StaticText "Ctrip Travel"
+      - generic
+        - StaticText "⌕"
+        - searchbox "Search" [ref=e161]
+      - button "Flights" [expanded=false, ref=e162]
+      - button "More services" [expanded=false, ref=e163]
+      - link "Log in and Register" [ref=e157]
+      - link "Log in" [ref=e158]
+      - link "Register" [ref=e159]
+  - main
+    - generic
+      - heading "Register" [level=1, ref=e160]
+      - paragraph
+        - StaticText "Create your Ctrip Travel account to book and manage trips."
+      - generic
+        - heading "Verify mobile number" [level=2, ref=e164]
+        - LabelText
+          - StaticText "Mobile number"
+        - StaticText "+86"
+        - textbox "Mobile number" [ref=e165]
+        - LabelText
+          - StaticText "Verification code"
+        - textbox "Verification code" [ref=e166]
+        - button "Send code" [ref=e167]
+        - button "Next, set password" [ref=e168]
+        - button "Registration agreement and privacy policy" [ref=e169]
+        - paragraph
+          - StaticText "A simulated code is delivered after Send code. Use 123456."
+  - contentinfo
+    - strong
+      - StaticText "Ctrip Travel"
+    - StaticText "Flights · Orders · Traveler information · Airport guidance"
+    - StaticText "Business date 2026-07-19 · Times shown in Asia/Shanghai"

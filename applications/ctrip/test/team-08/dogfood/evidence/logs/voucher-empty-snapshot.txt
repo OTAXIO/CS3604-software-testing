@@ -1,0 +1,37 @@
+- link "Skip to content" [ref=e3093]
+- generic
+  - banner
+    - navigation "Global navigation" [ref=e3160]
+      - link "Ctrip Travel" [ref=e3164]
+        - StaticText "Ctrip Travel"
+      - generic
+        - StaticText "⌕"
+        - searchbox "Search" [ref=e3166]
+      - button "Flights" [expanded=false, ref=e3167]
+      - button "More services" [expanded=false, ref=e3168]
+      - button "My account" [expanded=false, ref=e3169]
+  - main
+    - link "Home" [ref=e3161]
+    - StaticText "Reimbursement vouchers"
+    - heading "Reimbursement vouchers" [level=1, ref=e3162]
+    - paragraph
+      - StaticText "Reimbursement document services for eligible paid flight orders."
+    - region "Issuance rules" [ref=e3163]
+      - heading "Issuance rules" [level=2, ref=e3165]
+      - paragraph
+        - StaticText "Vouchers are available for eligible paid orders within 365 days of payment. Paid, completed orders can be issued automatically after travel. Issuance rules and processing are shown here for reference."
+    - generic
+      - tablist "Voucher lifecycle"
+        - tab "Pending" [selected, ref=e3170]
+        - tab "In progress" [ref=e3171]
+        - tab "Completed" [ref=e3172]
+      - region "Pending vouchers" [ref=e3173]
+        - heading "Pending vouchers" [level=2, ref=e3174]
+        - button "View more orders from the past year" [ref=e3175]
+        - paragraph
+          - StaticText "No vouchers available"
+  - contentinfo
+    - strong
+      - StaticText "Ctrip Travel"
+    - StaticText "Flights · Orders · Traveler information · Airport guidance"
+    - StaticText "Business date 2026-07-19 · Times shown in Asia/Shanghai"

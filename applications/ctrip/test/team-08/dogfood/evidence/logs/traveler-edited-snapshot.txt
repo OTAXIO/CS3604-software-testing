@@ -1,0 +1,39 @@
+- link "Skip to content" [ref=e5662]
+- generic
+  - banner
+    - navigation "Global navigation" [ref=e5663]
+      - link "Ctrip Travel" [ref=e5667]
+        - StaticText "Ctrip Travel"
+      - generic
+        - StaticText "⌕"
+        - searchbox "Search" [ref=e5672]
+      - button "Flights" [expanded=false, ref=e5673]
+      - button "More services" [expanded=false, ref=e5674]
+      - button "My account" [expanded=false, ref=e5675]
+  - main
+    - link "Home" [ref=e5664]
+    - link "Personal center" [ref=e5665]
+    - StaticText "Travelers"
+    - heading "Travelers" [level=1, ref=e5666]
+    - generic
+      - LabelText
+        - StaticText "Traveler name"
+      - textbox "Traveler name" [ref=e5668]
+      - button "Search travelers" [ref=e5669]
+      - button "Add traveler" [ref=e5670]
+      - region "Traveler list" [ref=e5671]
+        - heading "Traveler list" [level=2, ref=e5676]
+        - button "Delete selected" [ref=e5677]
+        - list
+          - listitem "Record Updated Traveler" [level=1, ref=e5678]
+            - checkbox "Updated Traveler" [checked=false, ref=e5679]
+            - StaticText "Updated Traveler"
+            - generic
+              - StaticText "ID 110101********1237"
+            - button "Edit" [ref=e5680]
+            - button "Delete" [ref=e5681]
+  - contentinfo
+    - strong
+      - StaticText "Ctrip Travel"
+    - StaticText "Flights · Orders · Traveler information · Airport guidance"
+    - StaticText "Business date 2026-07-19 · Times shown in Asia/Shanghai"

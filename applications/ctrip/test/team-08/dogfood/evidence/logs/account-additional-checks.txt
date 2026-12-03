@@ -1,0 +1,39 @@
+✓ Done
+Verification code login
+✓ Done
+✓ Done
+✓ Done
+Enter your account
+✓ Done
+✓ Done
+✓ Done
+Enter your password
+✓ Done
+✓ Done
+✓ Done
+My account
+✓ Done
+✓ Done
+✓ Done
+✓ Done
+✓ Done
+✓ Done
+✓ Done
+✓ Done
+✓ Done
+✓ Done
+✓ Done
+✓ Done
+Enter your mobile number
+✓ Done
+✓ Done
+✓ Done
+✓ Done
+Enter your verification code
+✓ Done
+✓ Done
+Incorrect verification code
+✓ Done
+✓ Done
+✓ Done
+Agree to terms first

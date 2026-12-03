@@ -1,0 +1,53 @@
+- link "Skip to content" [ref=e3093]
+- generic
+  - banner
+    - navigation "Global navigation" [ref=e3442]
+      - link "Ctrip Travel" [ref=e3446]
+        - StaticText "Ctrip Travel"
+      - generic
+        - StaticText "⌕"
+        - searchbox "Search" [ref=e3455]
+      - button "Flights" [expanded=false, ref=e3456]
+      - button "More services" [expanded=false, ref=e3457]
+      - link "Log in and Register" [ref=e3447]
+      - link "Log in" [ref=e3448]
+      - link "Register" [ref=e3449]
+  - main
+    - link "Home" [ref=e3443]
+    - StaticText "Airport guide"
+    - heading "Airport guide" [level=1, ref=e3444]
+    - paragraph
+      - StaticText "Terminal guides, city transport and essential airport services."
+    - region "Popular airports" [ref=e3445]
+      - heading "Popular airports" [level=2, ref=e3450]
+      - StaticText "Most searched"
+      - link "Beijing Capital Airport" [ref=e3451]
+      - link "Shanghai Pudong Airport" [ref=e3452]
+      - link "Guangzhou Baiyun Airport" [ref=e3453]
+    - generic
+      - tablist "Airport directory"
+        - tab "Domestic airports" [ref=e3458]
+        - tab "International and Hong Kong, Macau, Taiwan airports" [selected, ref=e3459]
+      - region "International and Hong Kong, Macau, Taiwan airports" [ref=e3460]
+        - heading "International and Hong Kong, Macau, Taiwan airports" [level=2, ref=e3463]
+        - link "Hong Kong International Airport" [ref=e3464]
+        - link "Tokyo Narita Airport" [ref=e3465]
+        - link "Singapore Changi Airport" [ref=e3466]
+    - complementary
+      - region "Today weather" [ref=e3454]
+        - heading "Today weather" [level=2, ref=e3461]
+        - StaticText "-5°C to 3°C"
+        - StaticText "Beijing"
+        - paragraph
+          - link "Boarding process" [ref=e3467]
+        - paragraph
+          - StaticText "Weather is a supplied snapshot for this guide, independent of the travel date."
+      - generic
+        - heading "Before you fly" [level=2, ref=e3462]
+        - paragraph
+          - StaticText "Check your terminal, allow time for security, and keep identification with you."
+  - contentinfo
+    - strong
+      - StaticText "Ctrip Travel"
+    - StaticText "Flights · Orders · Traveler information · Airport guidance"
+    - StaticText "Business date 2026-07-19 · Times shown in Asia/Shanghai"

@@ -1,0 +1,80 @@
+- link "Skip to content" [ref=e135]
+- generic
+  - banner
+    - navigation "Global navigation" [ref=e867]
+      - link "Ctrip Travel" [ref=e873]
+        - StaticText "Ctrip Travel"
+      - generic
+        - StaticText "⌕"
+        - searchbox "Search" [ref=e897]
+      - button "Flights" [expanded=false, ref=e898]
+      - button "More services" [expanded=false, ref=e899]
+      - button "My account" [expanded=false, ref=e900]
+  - main
+    - link "Home" [ref=e868]
+    - StaticText "Flight results"
+    - heading "Flight results" [level=1, ref=e869]
+    - paragraph
+      - StaticText "Beihai to Mars City · 2026-07-23 · Economy · "
+      - StaticText "Children included"
+    - region "Search criteria" [ref=e870]
+      - LabelText
+        - StaticText "Origin"
+      - textbox "Origin" [ref=e874]: Beihai
+        - StaticText "Beihai"
+      - LabelText
+        - StaticText "Destination"
+      - textbox "Destination" [ref=e875]: Mars City
+        - StaticText "Mars City"
+      - LabelText
+        - StaticText "Departure date"
+      - textbox "Departure date" [ref=e876]: 2026-07-23
+        - StaticText "2026-07-23"
+      - LabelText
+        - StaticText "Cabin class"
+      - combobox "Cabin class" [expanded=false, ref=e877]: Economy
+        - MenuListPopup
+          - option "Economy" [selected, ref=e903]
+          - option "Business" [ref=e904]
+          - option "First" [ref=e905]
+      - button "Update results" [ref=e878]
+      - button "Search flights" [ref=e879]
+    - region "Date bar" [ref=e871]
+      - button "2026-07-19" [ref=e880]
+      - button "2026-07-20" [ref=e881]
+      - button "2026-07-21" [ref=e882]
+      - button "2026-07-22" [ref=e883]
+      - button "2026-07-23" [ref=e884]
+      - button "2026-07-24" [ref=e885]
+      - button "More dates" [ref=e886]
+      - button "Next week" [ref=e887]
+    - complementary "Filters"
+      - heading "Filter flights" [level=2, ref=e888]
+      - heading "STOPS" [level=3, ref=e889]
+      - checkbox "Nonstop only" [checked=false, ref=e890]
+      - heading "AIRLINE" [level=3, ref=e891]
+      - LabelText
+        - StaticText "Airline"
+      - combobox "Airline" [expanded=false, ref=e892]: All airlines
+        - MenuListPopup
+          - option "All airlines" [selected, ref=e906]
+          - option "China Southern" [ref=e907]
+          - option "China Eastern" [ref=e908]
+          - option "Other airline" [ref=e909]
+      - heading "SORT BY" [level=3, ref=e893]
+      - button "Price: low to high" [ref=e894]
+      - button "On-time: high to low" [ref=e895]
+      - button "Departure: earliest first" [ref=e896]
+      - paragraph
+        - StaticText "Time and airport filters are available in the full search experience."
+    - region "Flight list" [ref=e872]
+      - generic
+        - heading "No flights found" [level=2, ref=e901]
+        - paragraph
+          - StaticText "Try another route or date. The published schedule has no matching flight."
+        - button "Modify search" [ref=e902]
+  - contentinfo
+    - strong
+      - StaticText "Ctrip Travel"
+    - StaticText "Flights · Orders · Traveler information · Airport guidance"
+    - StaticText "Business date 2026-07-19 · Times shown in Asia/Shanghai"

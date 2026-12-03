@@ -1,0 +1,1322 @@
+19:57:11 find
+role link
+click --name
+Log\ in --exact
+19:57:11 find
+role link
+click --name
+Verification\ code\ login --exact
+19:57:11 find
+role link
+click --name
+Password\ login --exact
+19:57:44 find
+label Account
+fill ctrip_user@example.com
+--exact 
+19:57:44 find
+label Password
+fill WrongPass123
+--exact 
+19:57:44 find
+role checkbox
+check --name
+Agree\ to\ terms --exact
+19:57:44 find
+role button
+click --name
+Log\ in --exact
+19:57:44 find
+label Password
+fill Travel1234
+--exact 
+19:57:44 find
+role checkbox
+uncheck --name
+Agree\ to\ terms --exact
+19:57:44 find
+role button
+click --name
+Log\ in --exact
+19:57:48 find
+role link
+click --name
+Verification\ code\ login --exact
+19:57:48 find
+label Mobile\ number
+fill 13800000011
+--exact 
+19:57:48 find
+label Verification\ code
+fill 123456
+--exact 
+19:57:48 find
+role checkbox
+check --name
+Agree\ to\ terms --exact
+19:57:48 find
+role button
+click --name
+Log\ in --exact
+19:57:48 find
+role button
+click --name
+Send\ code --exact
+19:57:51 find
+role button
+click --name
+Log\ in --exact
+19:57:52 find
+role button
+click --name
+My\ account --exact
+19:58:16 find
+role menuitem
+click --name
+Log\ out --exact
+19:58:16 reload
+19:58:16 find
+role link
+click --name
+Log\ in --exact
+19:58:17 find
+label Account
+fill ctrip_user@example.com
+--exact 
+19:58:17 find
+label Password
+fill Travel1234
+--exact 
+19:58:17 find
+role button
+click --name
+Log\ in --exact
+19:58:17 find
+role link
+click --name
+Verification\ code\ login --exact
+19:58:17 find
+label Mobile\ number
+fill 13800000011
+--exact 
+19:58:17 find
+label Verification\ code
+fill 123456
+--exact 
+19:58:17 find
+role checkbox
+click --name
+Agree\ to\ terms --exact
+19:58:17 find
+role button
+click --name
+Log\ in --exact
+19:58:17 find
+role button
+click --name
+Send\ code --exact
+19:58:17 find
+role button
+click --name
+Log\ in --exact
+19:58:17 find
+role button
+click --name
+My\ account --exact
+19:58:17 find
+role menuitem
+click --name
+Log\ out --exact
+19:58:17 find
+role link
+click --name
+Register --exact
+19:58:35 reload
+19:58:35 find
+role link
+click --name
+Register --exact
+19:58:36 find
+role button
+click --name
+Decline --exact
+19:58:36 find
+role link
+click --name
+Register --exact
+19:58:36 find
+role button
+click --name
+Agree\ and\ continue --exact
+19:58:36 find
+label Mobile\ number
+fill 13800000944
+--exact 
+19:58:36 find
+role button
+click --name
+Send\ code --exact
+19:58:36 find
+role button
+click --name
+Next,\ set\ password --exact
+19:58:36 find
+label Verification\ code
+fill 000000
+--exact 
+19:58:36 find
+role button
+click --name
+Next,\ set\ password --exact
+19:58:36 find
+label Verification\ code
+fill 123456
+--exact 
+19:58:36 find
+role button
+click --name
+Next,\ set\ password --exact
+19:59:00 find
+label Password
+fill abcdefgh
+--exact 
+19:59:00 find
+label Confirm\ password
+fill abcdefgh
+--exact 
+19:59:00 find
+role button
+click --name
+Complete\ registration --exact
+19:59:00 find
+label Password
+fill 12345678
+--exact 
+19:59:00 find
+label Confirm\ password
+fill 12345678
+--exact 
+19:59:00 find
+role button
+click --name
+Complete\ registration --exact
+19:59:00 find
+label Password
+fill Abcd123
+--exact 
+19:59:00 find
+label Confirm\ password
+fill Abcd123
+--exact 
+19:59:00 find
+role button
+click --name
+Complete\ registration --exact
+19:59:00 find
+label Password
+fill Abcd1234
+--exact 
+19:59:00 find
+label Confirm\ password
+fill Abcd1235
+--exact 
+19:59:00 find
+role button
+click --name
+Complete\ registration --exact
+19:59:00 find
+label Confirm\ password
+fill Abcd1234
+--exact 
+19:59:00 find
+role button
+click --name
+Complete\ registration --exact
+19:59:00 find
+label Account
+fill 13800000944
+--exact 
+19:59:00 find
+label Password
+fill Abcd1234
+--exact 
+19:59:00 find
+role checkbox
+click --name
+Agree\ to\ terms --exact
+19:59:00 find
+role button
+click --name
+Log\ in --exact
+19:59:37 find
+role checkbox
+check --name
+Agree\ to\ terms --exact
+19:59:37 find
+role button
+click --name
+Log\ in --exact
+19:59:37 find
+role button
+click --name
+Flights --exact
+19:59:53 find
+role button
+click --name
+More\ services --exact
+19:59:53 find
+role button
+click --name
+More\ services --exact
+19:59:53 find
+role radio
+click --name
+Round\ trip --exact
+19:59:54 find
+role radio
+click --name
+One\ way --exact
+19:59:54 find
+role button
+click --name
+Swap\ cities --exact
+19:59:54 find
+role button
+click --name
+Swap\ cities --exact
+19:59:54 find
+role textbox
+click --name
+Origin --exact
+20:00:09 find
+role button
+click --name
+Chengdu --exact
+20:00:09 find
+role textbox
+click --name
+Destination --exact
+20:00:09 find
+role tab
+click --name
+GHIJ --exact
+20:00:09 find
+role button
+click --name
+Guangzhou --exact
+20:00:09 find
+role textbox
+click --name
+Departure\ date --exact
+20:00:09 find
+text 2026-07-21
+click --exact
+20:00:26 find
+role button
+click --name
+Add\ return --exact
+20:01:05 find
+role link
+click --name
+Home --exact
+20:01:05 find
+role textbox
+click --name
+Departure\ date --exact
+20:01:05 find
+role button
+click --name
+2026-07-22 --exact
+20:01:26 find
+role textbox
+click --name
+Departure\ date --exact
+20:01:26 find
+role button
+click --name
+2026-07-21 --exact
+20:01:26 find
+role button
+click --name
+Add\ return --exact
+20:01:26 find
+role button
+click --name
+2026-07-25 --exact
+20:01:26 find
+role radio
+click --name
+One\ way --exact
+20:01:26 find
+label Destination
+fill Chengdu
+--exact 
+20:01:26 find
+role button
+click --name
+Search\ flights --exact
+20:01:26 find
+label Destination
+fill Guangzhou
+--exact 
+20:01:26 find
+role checkbox
+check --name
+Traveling\ with\ children --exact
+20:01:26 find
+role button
+click --name
+Search\ flights --exact
+20:01:59 find
+role button
+click --name
+Price:\ low\ to\ high --exact
+20:01:59 find
+role button
+click --name
+On-time:\ high\ to\ low --exact
+20:01:59 find
+role button
+click --name
+Departure:\ earliest\ first --exact
+20:02:00 find
+role checkbox
+click --name
+Nonstop\ only --exact
+20:02:00 select
+@e756 China\ Southern
+20:02:00 select
+@e773 All\ airlines
+20:02:00 find
+role checkbox
+click --name
+Nonstop\ only --exact
+20:02:00 find
+role button
+click --name
+More\ dates --exact
+20:02:00 find
+role button
+click --name
+Close\ dialog --exact
+20:02:00 find
+role button
+click --name
+Next\ week --exact
+20:02:26 find
+role button
+click --name
+More\ dates --exact
+20:02:26 find
+role button
+click --name
+Close\ dialog --exact
+20:02:26 find
+label Origin
+fill Beihai
+--exact 
+20:02:26 find
+label Destination
+fill Mars\ City
+--exact 
+20:02:26 find
+label Departure\ date
+fill 2026-07-23
+--exact 
+20:02:26 find
+role button
+click --name
+Update\ results --exact
+20:02:27 find
+role button
+click --name
+Modify\ search --exact
+20:02:47 find
+label Origin
+fill Chengdu
+--exact 
+20:02:47 find
+label Destination
+fill Guangzhou
+--exact 
+20:02:47 find
+label Departure\ date
+fill 2026-07-21
+--exact 
+20:02:47 find
+role button
+click --name
+Update\ results --exact
+20:02:47 find
+role button
+click --name
+More\ dates --exact
+20:02:48 find
+role button
+click --name
+Close\ dialog --exact
+20:02:48 find
+role button
+click --name
+2026-07-22 --exact
+20:02:48 find
+role button
+click --name
+2026-07-21 --exact
+20:03:24 find role button click --name 2026-07-22 --exact
+20:03:24 find role button click --name 2026-07-21 --exact
+20:03:25 click @e1110
+20:03:25 click @e1116
+20:03:25 find role link click --name Home --exact
+20:03:25 find role button click --name Chengdu\ -\ Guangzhou --exact
+20:03:26 find role button click --name My\ account --exact
+20:03:26 find role menuitem click --name Log\ out --exact
+20:03:26 find role link click --name Log\ in --exact
+20:03:26 find label Account fill ctrip_user@example.com --exact
+20:03:27 find label Password fill Travel1234 --exact
+20:03:27 find role checkbox check --name Agree\ to\ terms --exact
+20:03:27 find role button click --name Log\ in --exact
+20:03:27 find role button click --name Search\ flights --exact
+20:03:27 click @e1228
+20:03:28 click @e1239
+20:03:51 find role button click --name Show\ reminder\ details --exact
+20:03:51 find role checkbox click --name Zhang\ San --exact
+20:03:51 find role checkbox click --name Li\ Si --exact
+20:03:51 find role checkbox click --name Li\ Si --exact
+20:03:52 find role checkbox click --name Zhang\ San --exact
+20:03:52 find role button click --name Add\ passenger --exact
+20:03:52 find role button click --name Close\ dialog --exact
+20:03:52 find role button click --name Insurance\ terms --exact
+20:03:52 find role button click --name Close\ dialog --exact
+20:03:53 find role checkbox click --name Combo\ insurance --exact
+20:03:53 find role checkbox click --name Extra\ 10\ kg --exact
+20:03:53 find role button click --name Fee\ details --exact
+20:04:22 find role checkbox click --name Combo\ insurance --exact
+20:04:22 find role button click --name Fee\ details --exact
+20:04:23 find role checkbox click --name Extra\ 10\ kg --exact
+20:04:23 find role button click --name Fee\ details --exact
+20:04:23 find label Pickup\ address fill No.\ 1\ Tianfu\ Avenue,\ Chengdu --exact
+20:04:23 find role checkbox click --name Airport\ drop-off --exact
+20:04:23 find role checkbox click --name Airport\ drop-off --exact
+20:04:23 find role button click --name Fee\ details --exact
+20:04:24 find role checkbox click --name Tianfu\ T2\ lounge --exact
+20:04:24 find role checkbox click --name Tianfu\ T2\ lounge --exact
+20:04:24 find role button click --name Fee\ details --exact
+20:04:24 find label Full\ name fill Wang\ Wu --exact
+20:04:24 find label ID\ number fill 123 --exact
+20:04:24 find role textbox click --name Contact\ mobile --exact
+20:04:25 find label Contact\ mobile fill 13800000014 --exact
+20:04:25 find role checkbox check --name Agree\ to\ booking\ terms --exact
+20:04:25 find role button click --name Submit\ order --exact
+20:04:25 find label ID\ number fill 110101199001011237 --exact
+20:04:25 uncheck @e1694
+20:04:25 find role button click --name Submit\ order --exact
+20:04:26 find role checkbox check --name Agree\ to\ booking\ terms --exact
+20:04:26 dblclick @e1695
+20:04:46 reload
+20:04:46 find role radio click --name Alipay --exact
+20:04:46 dblclick @e1723
+20:04:46 find role button click --name My\ account --exact
+20:04:46 find role link click --name Orders --exact
+20:05:30 find role button click --name My\ account --exact
+20:05:30 find role menuitem click --name Log\ out --exact
+20:05:30 find role link click --name Log\ in --exact
+20:05:30 find label Account fill ctrip_order_read@example.com --exact
+20:05:30 find label Password fill Travel1234 --exact
+20:05:30 find role checkbox check --name Agree\ to\ terms --exact
+20:05:30 find role button click --name Log\ in --exact
+20:05:31 find role button click --name My\ account --exact
+20:05:31 find role link click --name Orders --exact
+20:06:00 find role tab click --name Pending\ payment --exact
+20:06:00 find role tab click --name Not\ traveled --exact
+20:06:00 find role tab click --name Pending\ review --exact
+20:06:01 find role tab click --name All\ orders --exact
+20:06:01 find label Order\ number fill CTRIP20260721001 --exact
+20:06:01 find role button click --name Search\ orders --exact
+20:06:01 find role link click --name View\ details --exact
+20:06:02 find role button click --name Refund\ and\ change\ rules --exact
+20:06:30 find role button click --name My\ account --exact
+20:06:30 find role menuitem click --name Log\ out --exact
+20:06:30 find role link click --name Log\ in --exact
+20:06:30 find label Account fill ctrip_order_cancel@example.com --exact
+20:06:30 find label Password fill Travel1234 --exact
+20:06:30 find role checkbox check --name Agree\ to\ terms --exact
+20:06:31 find role button click --name Log\ in --exact
+20:06:31 find role button click --name My\ account --exact
+20:06:31 find role link click --name Orders --exact
+20:06:31 find role link click --name View\ details --exact
+20:06:31 find role button click --name Cancel\ order --exact
+20:06:31 find role button click --name Keep\ order --exact
+20:06:32 find role button click --name Cancel\ order --exact
+20:06:55 find role button click --name Confirm\ cancellation --exact
+20:07:49 reload
+20:07:49 find role link click --name Orders --exact
+20:07:49 find label Order\ number fill CTRIP20260721001 --exact
+20:07:49 find role button click --name Search\ orders --exact
+20:07:49 find role button click --name My\ account --exact
+20:07:49 find role menuitem click --name Log\ out --exact
+20:07:50 find role link click --name Log\ in --exact
+20:07:50 find label Account fill ctrip_personal_read@example.com --exact
+20:07:50 find label Password fill Travel1234 --exact
+20:07:50 find role checkbox check --name Agree\ to\ terms --exact
+20:07:50 find role button click --name Log\ in --exact
+20:07:50 find role button click --name My\ account --exact
+20:07:51 find role link click --name Personal\ center --exact
+20:07:51 find role button click --name Common\ information --exact
+20:07:51 find role button click --name Common\ information --exact
+20:07:51 find role button click --name Common\ information --exact
+20:07:51 find role link click --name Travelers --exact
+20:07:52 find role button click --name Add\ traveler --exact
+20:08:19 find role button click --name Save\ traveler --exact
+20:08:19 find label Full\ name fill Wang\ O’Neil\ 张 --exact
+20:08:19 find label ID\ number fill 110101199001011237 --exact
+20:08:20 dblclick @e1962
+20:08:20 reload
+20:08:20 find label Traveler\ name fill Li\ Si --exact
+20:08:20 find role button click --name Search\ travelers --exact
+20:08:20 find label Traveler\ name fill Nobody\ Example --exact
+20:08:20 find role button click --name Search\ travelers --exact
+20:08:21 find label Traveler\ name fill Wang\ O’Neil\ 张 --exact
+20:08:21 find role button click --name Search\ travelers --exact
+20:08:21 find role button click --name Edit --exact
+20:08:21 find label Full\ name fill Wang\ Updated --exact
+20:08:21 find role button click --name Save\ traveler --exact
+20:08:47 find label Traveler\ name fill '' --exact
+20:08:47 find role button click --name Search\ travelers --exact
+20:08:47 find role button click --name Add\ traveler --exact
+20:08:47 find label Full\ name fill Dogfood\ Double\ Retry --exact
+20:08:47 find label ID\ number fill 110101199001011237 --exact
+20:08:47 dblclick @e2034
+20:08:48 reload
+20:08:49 find role button click --name Add\ traveler --exact
+20:08:50 type @e2087 Dogfood\ Double\ Video
+20:08:50 type @e2088 110101199001011237
+20:08:52 dblclick @e2089
+20:08:53 reload
+20:09:40 find role button click --name Add\ traveler --exact
+20:09:40 find label Full\ name fill Dogfood\ Keep --exact
+20:09:40 find label ID\ number fill 110101199001011237 --exact
+20:09:40 find role button click --name Save\ traveler --exact
+20:09:40 click @e2169
+20:09:41 find role button click --name Keep\ traveler --exact
+20:09:41 reload
+20:09:41 click @e2204
+20:09:41 find role button click --name Confirm\ deletion --exact
+20:09:41 reload
+20:09:42 find role checkbox click --name Dogfood\ Keep --exact
+20:09:42 find role checkbox click --name Li\ Si --exact
+20:09:42 find role button click --name Delete\ selected --exact
+20:09:42 find role button click --name Confirm\ deletion --exact
+20:09:42 reload
+20:09:43 find role link click --name Personal\ center --exact
+20:09:43 find role button click --name Common\ information --exact
+20:09:43 find role link click --name Addresses --exact
+20:09:43 find role button click --name Add\ address --exact
+20:10:14 find role button click --name Save\ address --exact
+20:10:15 find label Recipient fill Dogfood\ Address\ One --exact
+20:10:15 find label City fill Shanghai --exact
+20:10:15 find label District fill Pudong\ New\ Area --exact
+20:10:15 find label Street\ address fill No.\ 100\ Century\ Avenue --exact
+20:10:15 find label Mobile\ number fill 13800000027 --exact
+20:10:15 find role button click --name Save\ address --exact
+20:10:15 reload
+20:10:16 click @e2364
+20:10:42 find role link click --name Back\ to\ addresses --exact
+20:10:42 find role button click --name Add\ address --exact
+20:10:42 find label Recipient fill Dogfood\ Address\ Two --exact
+20:10:42 find label City fill Shanghai --exact
+20:10:42 find label District fill Pudong\ New\ Area --exact
+20:10:42 find label Street\ address fill No.\ 100\ Century\ Avenue --exact
+20:10:43 find label Mobile\ number fill 13800000027 --exact
+20:10:43 find role button click --name Save\ address --exact
+20:10:43 find role button click --name Add\ address --exact
+20:10:43 find label Recipient fill Dogfood\ Address\ Three --exact
+20:10:43 find label City fill Shanghai --exact
+20:10:43 find label District fill Pudong\ New\ Area --exact
+20:10:43 find label Street\ address fill No.\ 100\ Century\ Avenue --exact
+20:10:44 find label Mobile\ number fill 13800000027 --exact
+20:10:44 find role button click --name Save\ address --exact
+20:10:44 click @e2405
+20:10:44 find role button click --name Confirm\ deletion --exact
+20:10:44 reload
+20:10:45 find role checkbox click --name Dogfood\ Address\ Two --exact
+20:10:45 find role checkbox click --name Dogfood\ Address\ Three --exact
+20:10:45 find role button click --name Delete\ selected --exact
+20:11:09 find role button click --name Delete\ selected --exact
+20:11:09 find role button click --name Confirm\ deletion --exact
+20:11:09 reload
+20:11:10 find role link click --name Personal\ center --exact
+20:11:10 find role button click --name Common\ information --exact
+20:11:10 find role link click --name Contacts --exact
+20:11:10 find role button click --name Add\ contact --exact
+20:11:51 find label Contact\ name fill Dogfood\ Contact\ One --exact
+20:12:27 fill @e2495 Dogfood\ Contact\ One
+20:12:27 find label Mobile\ number fill 13800000017 --exact
+20:12:27 find label Email fill dogfood.contact@example.com --exact
+20:12:27 find role checkbox check --name Default\ contact --exact
+20:12:27 find role button click --name Save\ contact --exact
+20:12:28 reload
+20:12:28 find label Contact\ name fill Absent\ Contact --exact
+20:12:28 find role button click --name Search\ contacts --exact
+20:12:28 find label Contact\ name fill '' --exact
+20:12:28 find role button click --name Search\ contacts --exact
+20:12:28 find role link click --name Personal\ center --exact
+20:12:29 find role button click --name Common\ information --exact
+20:12:29 find role link click --name Addresses --exact
+20:12:29 find role checkbox click --name Dogfood\ Address\ Two --exact
+20:12:29 find role checkbox click --name Dogfood\ Address\ Three --exact
+20:12:29 scroll up 2000
+20:12:30 click @e2542
+20:13:02 find role button click --name Confirm\ deletion --exact
+20:13:02 reload
+20:13:03 find role link click --name Personal\ center --exact
+20:13:03 find role button click --name Common\ information --exact
+20:13:03 find role link click --name Contacts --exact
+20:13:03 find role button click --name Add\ contact --exact
+20:13:03 fill @e2598 Dogfood\ Contact\ Two
+20:13:03 find label Mobile\ number fill 13800000018 --exact
+20:13:04 find label Email fill dogfood.two@example.com --exact
+20:13:04 find role checkbox check --name Default\ contact --exact
+20:13:04 find role button click --name Save\ contact --exact
+20:13:04 find role button click --name Add\ contact --exact
+20:13:04 fill @e2622 Dogfood\ Contact\ Three
+20:13:04 find label Mobile\ number fill 13800000019 --exact
+20:13:05 find label Email fill dogfood.three@example.com --exact
+20:13:05 find role button click --name Save\ contact --exact
+20:13:05 click @e2638
+20:13:05 find role button click --name Confirm\ deletion --exact
+20:13:05 reload
+20:13:06 find role checkbox click --name Dogfood\ Contact\ Two --exact
+20:13:06 find role checkbox click --name Dogfood\ Contact\ One --exact
+20:13:06 scroll up 2000
+20:13:06 click @e2655
+20:13:07 find role button click --name Confirm\ deletion --exact
+20:13:07 reload
+20:13:07 find role link click --name Personal\ center --exact
+20:13:07 find role button click --name Common\ information --exact
+20:13:07 find role link click --name Invoice\ titles --exact
+20:13:08 find role button click --name Add\ invoice\ title --exact
+20:13:37 find role button click --name Save --exact
+20:13:37 find label Invoice\ title fill Dogfood\ Missing\ Tax --exact
+20:13:37 find role button click --name Save --exact
+20:13:38 find role checkbox click --name Special\ VAT\ invoice --exact
+20:13:38 find role checkbox click --name Special\ VAT\ invoice --exact
+20:13:38 find label Taxpayer\ ID fill 91310000123456789B --exact
+20:13:38 find label Invoice\ title fill Dogfood\ Invoice\ One --exact
+20:13:38 find role button click --name Save --exact
+20:13:38 reload
+20:13:39 find label Search\ invoice\ titles fill Absent\ Invoice --exact
+20:13:39 find role button click --name Search --exact
+20:13:39 find label Search\ invoice\ titles fill '' --exact
+20:13:39 find role button click --name Search --exact
+20:13:39 find role button click --name Add\ invoice\ title --exact
+20:13:39 find label Invoice\ title fill Dogfood\ Invoice\ Two --exact
+20:13:40 find label Taxpayer\ ID fill 91310000123456789C --exact
+20:13:40 find role button click --name Save --exact
+20:13:40 find role button click --name Add\ invoice\ title --exact
+20:13:40 find label Invoice\ title fill Dogfood\ Invoice\ Three --exact
+20:13:40 find label Taxpayer\ ID fill 91310000123456789D --exact
+20:13:40 find role button click --name Save --exact
+20:13:40 click @e2745
+20:13:41 find role button click --name Confirm\ deletion --exact
+20:13:41 reload
+20:13:41 find role checkbox click --name Dogfood\ Invoice\ One --exact
+20:13:41 find role checkbox click --name Dogfood\ Invoice\ Two --exact
+20:13:41 scroll up 2000
+20:13:42 click @e2764
+20:13:42 find role button click --name Confirm\ deletion --exact
+20:13:42 reload
+20:14:09 find role button click --name My\ account --exact
+20:14:09 find role menuitem click --name Log\ out --exact
+20:14:10 find role link click --name Log\ in --exact
+20:14:10 find label Account fill ctrip_profile_read@example.com --exact
+20:14:10 find label Password fill Travel1234 --exact
+20:14:10 find role checkbox check --name Agree\ to\ terms --exact
+20:14:10 find role button click --name Log\ in --exact
+20:14:10 find role button click --name My\ account --exact
+20:14:11 find role link click --name Orders --exact
+20:14:11 find role button click --name My\ account --exact
+20:14:11 find role link click --name Personal\ center --exact
+20:14:11 find role button click --name My\ information --exact
+20:14:12 find role link click --name Personal\ center --exact
+20:14:12 find role button click --name Account\ security --exact
+20:14:39 click @e2837
+20:15:03 find label Current\ password fill WrongPass123 --exact
+20:15:03 find label New\ password fill NewTravel1234! --exact
+20:15:03 find label Confirm\ new\ password fill NewTravel1234! --exact
+20:15:03 find role button click --name Complete --exact
+20:15:04 find role button click --name Cancel --exact
+20:15:04 find role link click --name Ctrip\ Travel --exact
+20:15:04 find role button click --name My\ account --exact
+20:15:04 find role menuitem click --name Log\ out --exact
+20:15:04 find role link click --name Log\ in --exact
+20:15:04 find label Account fill ctrip_profile_read@example.com --exact
+20:15:05 find label Password fill Travel1234 --exact
+20:15:05 find role checkbox check --name Agree\ to\ terms --exact
+20:15:05 find role button click --name Log\ in --exact
+20:15:05 find role button click --name My\ account --exact
+20:15:05 find role link click --name Personal\ center --exact
+20:15:05 find role button click --name Account\ security --exact
+20:15:05 click @e2875
+20:15:44 find label Login\ password fill WrongPass123 --exact
+20:15:44 find label New\ phone fill 13900000018 --exact
+20:15:44 find role button click --name Next,\ verify\ new\ phone --exact
+20:15:44 find role button click --name Cancel --exact
+20:15:44 click @e2877
+20:15:45 find role button click --name Send\ verification\ code --exact
+20:15:45 find label Verification\ code fill 000000 --exact
+20:15:45 find role button click --name Next,\ verify\ new\ email --exact
+20:15:45 find label Verification\ code fill 123456 --exact
+20:15:45 find role button click --name Next,\ verify\ new\ email --exact
+20:15:46 find role button click --name My\ account --exact
+20:15:46 find role menuitem click --name Log\ out --exact
+20:15:46 find role link click --name Log\ in --exact
+20:15:46 find label Account fill ctrip_phone_binding@example.com --exact
+20:15:46 find label Password fill Travel1234 --exact
+20:15:46 find role checkbox check --name Agree\ to\ terms --exact
+20:15:46 find role button click --name Log\ in --exact
+20:15:47 find role button click --name My\ account --exact
+20:15:47 find role link click --name Personal\ center --exact
+20:15:47 find role button click --name Account\ security --exact
+20:15:47 click @e2920
+20:15:47 find label Login\ password fill Travel1234 --exact
+20:15:47 find label New\ phone fill 13900000018 --exact
+20:15:48 find role button click --name Next,\ verify\ new\ phone --exact
+20:16:21 find role button click --name My\ account --exact
+20:16:21 find role menuitem click --name Log\ out --exact
+20:16:21 find role link click --name Log\ in --exact
+20:16:21 find label Account fill ctrip_password_change@example.com --exact
+20:16:21 find label Password fill Travel1234 --exact
+20:16:21 find role checkbox check --name Agree\ to\ terms --exact
+20:16:22 find role button click --name Log\ in --exact
+20:16:22 find role button click --name My\ account --exact
+20:16:22 find role link click --name Personal\ center --exact
+20:16:22 find role button click --name Account\ security --exact
+20:16:22 click @e2949
+20:16:22 find label Current\ password fill Travel1234 --exact
+20:16:22 find label New\ password fill NewTravel1234! --exact
+20:16:23 find label Confirm\ new\ password fill NewTravel1234! --exact
+20:16:23 find role button click --name Complete --exact
+20:16:51 find role link click --name Go\ to\ sign\ in --exact
+20:16:51 find label Account fill ctrip_password_change@example.com --exact
+20:16:52 find label Password fill Travel1234 --exact
+20:16:52 find role checkbox check --name Agree\ to\ terms --exact
+20:16:52 find role button click --name Log\ in --exact
+20:16:52 find label Password fill NewTravel1234! --exact
+20:16:52 find role button click --name Log\ in --exact
+20:16:52 find role button click --name My\ account --exact
+20:16:52 find role menuitem click --name Log\ out --exact
+20:16:53 find role link click --name Log\ in --exact
+20:16:53 find label Account fill ctrip_profile_edit@example.com --exact
+20:16:53 find label Password fill Travel1234 --exact
+20:16:53 find role checkbox check --name Agree\ to\ terms --exact
+20:16:53 find role button click --name Log\ in --exact
+20:16:53 find role button click --name My\ account --exact
+20:16:54 find role link click --name Personal\ center --exact
+20:16:54 find role button click --name My\ information --exact
+20:16:54 find role button click --name Edit --exact
+20:17:24 find label Nickname fill Profile\ Editor --exact
+20:17:24 find label Real\ name fill Wang\ Lin --exact
+20:17:24 select @e2995 Female
+20:17:24 find label Date\ of\ birth fill 1992-05-16 --exact
+20:17:24 find role button click --name Save --exact
+20:17:24 reload
+20:17:25 find role button click --name Flights --exact
+20:17:25 find role link click --name Flight\ status --exact
+20:18:11 find role radio click --name Route --exact
+20:18:11 find label Origin fill Shanghai --exact
+20:18:11 find label Destination fill Beijing --exact
+20:18:11 find role button click --name Swap\ cities --exact
+20:18:11 find role radio click --name Flight\ number --exact
+20:18:11 find label Flight\ number fill JD5162 --exact
+20:18:35 fill @e3038 JD5162
+20:18:35 find role button click --name Search --exact
+20:18:36 find role button click --name Flights --exact
+20:18:36 find role link click --name Flight\ status --exact
+20:18:36 find role button click --name JD5162 --exact
+20:18:36 find role radio click --name Route --exact
+20:18:57 find label Origin fill Shanghai --exact
+20:18:58 find label Destination fill Beijing --exact
+20:18:58 find role button click --name Search --exact
+20:18:58 find role link click --name Home --exact
+20:18:58 find role button click --name Flights --exact
+20:18:58 find role link click --name Flight\ status --exact
+20:18:58 find role button click --name Shanghai\ -\ Beijing --exact
+20:18:59 find role button click --name Clear\ history --exact
+20:18:59 reload
+20:18:59 find role button click --name My\ account --exact
+20:18:59 find role menuitem click --name Log\ out --exact
+20:18:59 find role link click --name Log\ in --exact
+20:18:59 find label Account fill ctrip_history_isolation@example.com --exact
+20:19:00 find label Password fill Travel1234 --exact
+20:19:00 find role checkbox check --name Agree\ to\ terms --exact
+20:19:00 find role button click --name Log\ in --exact
+20:19:00 find role button click --name Flights --exact
+20:19:00 find role link click --name Flight\ status --exact
+20:19:00 fill @e3131 JD5162
+20:19:01 find role button click --name Search --exact
+20:19:01 find role link click --name Home --exact
+20:19:01 find role button click --name My\ account --exact
+20:19:01 find role menuitem click --name Log\ out --exact
+20:19:01 find role link click --name Log\ in --exact
+20:19:01 find label Account fill ctrip_profile_read@example.com --exact
+20:19:01 find label Password fill Travel1234 --exact
+20:19:02 find role checkbox check --name Agree\ to\ terms --exact
+20:19:02 find role button click --name Log\ in --exact
+20:19:02 find role button click --name Flights --exact
+20:19:02 find role link click --name Flight\ status --exact
+20:19:30 find role button click --name More\ services --exact
+20:19:31 find role button click --name Reimbursement\ vouchers --exact
+20:19:31 find role button click --name My\ account --exact
+20:19:31 find role menuitem click --name Log\ out --exact
+20:19:31 find role link click --name Log\ in --exact
+20:19:31 find label Account fill ctrip_voucher_read@example.com --exact
+20:19:31 find label Password fill Travel1234 --exact
+20:19:32 find role checkbox check --name Agree\ to\ terms --exact
+20:19:32 find role button click --name Log\ in --exact
+20:19:32 find role button click --name More\ services --exact
+20:19:32 find role button click --name Reimbursement\ vouchers --exact
+20:19:32 find role tab click --name Completed --exact
+20:19:32 find role tab click --name In\ progress --exact
+20:19:33 find role tab click --name Pending --exact
+20:19:56 find role button click --name My\ account --exact
+20:19:56 find role menuitem click --name Log\ out --exact
+20:19:56 find role link click --name Log\ in --exact
+20:19:57 find label Account fill ctrip_voucher_pending@example.com --exact
+20:19:57 find label Password fill Travel1234 --exact
+20:19:57 find role checkbox check --name Agree\ to\ terms --exact
+20:19:57 find role button click --name Log\ in --exact
+20:19:57 find role button click --name More\ services --exact
+20:19:57 find role button click --name Reimbursement\ vouchers --exact
+20:19:58 find role button click --name My\ account --exact
+20:19:58 find role link click --name Orders --exact
+20:19:58 find role button click --name My\ account --exact
+20:19:58 find role menuitem click --name Log\ out --exact
+20:19:58 find role link click --name Log\ in --exact
+20:19:58 find label Account fill ctrip_voucher_history@example.com --exact
+20:19:58 find label Password fill Travel1234 --exact
+20:19:59 find role checkbox check --name Agree\ to\ terms --exact
+20:19:59 find role button click --name Log\ in --exact
+20:19:59 find role button click --name More\ services --exact
+20:19:59 find role button click --name Reimbursement\ vouchers --exact
+20:19:59 find role button click --name View\ more\ orders\ from\ the\ past\ year --exact
+20:20:00 find role button click --name My\ account --exact
+20:20:00 find role menuitem click --name Log\ out --exact
+20:20:00 find role button click --name Flights --exact
+20:20:00 find role button click --name More\ services --exact
+20:20:00 find role button click --name Airport\ guide --exact
+20:20:16 find role button click --name C --exact
+20:20:16 find role link click --name Boarding\ process --exact
+20:20:32 find role tab click --name Transportation --exact
+20:20:32 find role tab click --name Phone\ numbers --exact
+20:20:33 find role link click --name Airport\ guide --exact
+20:20:33 find role link click --name Shanghai\ Pudong\ Airport --exact
+20:20:33 find role link click --name Airport\ guide --exact
+20:20:33 find role link click --name Guangzhou\ Baiyun\ Airport --exact
+20:20:59 find role tab click --name Transportation --exact
+20:20:59 find role tab click --name Phone\ numbers --exact
+20:20:59 find role link click --name Airport\ guide --exact
+20:20:59 find role button click --name Flights --exact
+20:20:59 find role button click --name More\ services --exact
+20:21:00 find role button click --name International\ airport\ directory --exact
+20:21:00 find role link click --name Hong\ Kong\ International\ Airport --exact
+20:21:00 find role link click --name Airport\ guide --exact
+20:21:00 find role button click --name Flights --exact
+20:21:00 find role button click --name More\ services --exact
+20:21:01 find role button click --name Domestic\ airport\ directory --exact
+20:21:01 find role link click --name Chengdu --exact
+20:21:25 find role link click --name Airport\ guide --exact
+20:21:25 find role link click --name Beijing\ Capital\ Airport --exact
+20:21:25 find role link click --name Airport\ guide --exact
+20:21:26 find role button click --name B --exact
+20:21:26 find role button click --name Z --exact
+20:21:26 find role tab click --name International\ and\ Hong\ Kong,\ Macau,\ Taiwan\ airports --exact
+20:21:26 find role link click --name Tokyo\ Narita\ Airport --exact
+20:21:26 find role link click --name Airport\ guide --exact
+20:21:27 find role tab click --name International\ and\ Hong\ Kong,\ Macau,\ Taiwan\ airports --exact
+20:21:27 find role link click --name Singapore\ Changi\ Airport --exact
+20:21:27 find role link click --name Airport\ guide --exact
+20:21:27 find role tab click --name Domestic\ airports --exact
+20:21:27 find role button click --name C --exact
+20:21:27 find role link click --name Chongqing --exact
+20:21:28 find role link click --name Airport\ guide --exact
+20:21:28 find role button click --name C --exact
+20:21:28 find role link click --name Changchun --exact
+20:21:28 find role link click --name Ctrip\ Travel --exact
+20:21:28 find role button click --name Search\ flights --exact
+20:21:29 find role button click --name More\ dates --exact
+20:21:57 find role button click --name 2026-07-18 --exact
+20:21:57 find role button click --name More\ dates --exact
+20:21:57 find role button click --name 2026-07-18 --exact
+20:22:29 find role link click --name Home --exact
+20:22:29 find role textbox click --name Departure\ date --exact
+20:22:29 find role button click --name 2026-07-21 --exact
+20:22:29 find role button click --name Search\ flights --exact
+20:22:30 find role button click --name More\ dates --exact
+20:22:30 find role button click --name 2026-07-18 --exact
+20:23:05 find role button click --name More\ dates --exact
+20:23:05 find role button click --name 2026-07-18 --exact
+20:23:06 find role link click --name Home --exact
+20:23:07 find role textbox click --name Departure\ date --exact
+20:23:08 find role button click --name 2026-07-21 --exact
+20:23:09 find role button click --name Search\ flights --exact
+20:23:10 find role button click --name More\ dates --exact
+20:23:11 find role button click --name 2026-07-18 --exact
+20:23:53 find role button click --name Flights --exact
+20:23:53 find role button click --name More\ services --exact
+20:23:53 find role button click --name International\ airport\ directory --exact
+20:23:53 find role link click --name Tokyo\ Narita\ Airport --exact
+20:23:54 find role link click --name Airport\ guide --exact
+20:23:54 find role tab click --name International\ and\ Hong\ Kong,\ Macau,\ Taiwan\ airports --exact
+20:23:54 find role link click --name Singapore\ Changi\ Airport --exact
+20:23:55 find role link click --name Airport\ guide --exact
+20:23:56 find role tab click --name International\ and\ Hong\ Kong,\ Macau,\ Taiwan\ airports --exact
+20:23:57 find role link click --name Tokyo\ Narita\ Airport --exact
+20:23:59 find role link click --name Airport\ guide --exact
+20:23:59 find role tab click --name Domestic\ airports --exact
+20:23:59 find role button click --name C --exact
+20:24:00 find role link click --name Chongqing --exact
+20:24:37 find role link click --name Ctrip\ Travel --exact
+20:24:37 fill @e4234 Airport\ guide
+20:24:37 press Enter
+20:24:38 find role radio click --name Multi-city --exact
+20:24:38 find role radio click --name Round\ trip --exact
+20:24:38 find role textbox click --name Departure\ date --exact
+20:24:39 find role button click --name 2026-07-21 --exact
+20:24:39 find role button click --name Add\ return --exact
+20:25:00 find role textbox click --name Return\ date --exact
+20:25:00 find role button click --name 2026-07-25 --exact
+20:25:00 find role textbox click --name Departure\ date --exact
+20:25:01 find role button click --name 2026-07-28 --exact
+20:25:01 find role button click --name Search\ flights --exact
+20:25:25 scroll up 2000
+20:25:26 find role textbox click --name Departure\ date --exact
+20:25:26 find role button click --name 2026-07-21 --exact
+20:25:26 find role textbox click --name Return\ date --exact
+20:25:27 find role button click --name 2026-07-25 --exact
+20:25:27 find role textbox click --name Departure\ date --exact
+20:25:27 find role button click --name 2026-07-28 --exact
+20:25:28 scroll up 2000
+20:25:28 find role textbox click --name Departure\ date --exact
+20:25:29 find role button click --name 2026-07-21 --exact
+20:25:30 find role textbox click --name Return\ date --exact
+20:25:30 find role button click --name 2026-07-25 --exact
+20:25:31 find role textbox click --name Departure\ date --exact
+20:25:33 find role button click --name 2026-07-28 --exact
+20:26:09 scroll up 2000
+20:26:10 find role radio click --name One\ way --exact
+20:26:10 find role textbox click --name Departure\ date --exact
+20:26:10 find role button click --name 2026-07-21 --exact
+20:26:11 fill @e4234 JD5162
+20:26:11 press Enter
+20:26:11 fill @e4234 Airport\ guide
+20:26:12 press Enter
+20:26:12 fill @e4234 ''
+20:26:14 type @e4234 JD5162
+20:26:15 press Enter
+20:27:07 find role link click --name Log\ in --exact
+20:27:07 find label Password fill Travel1234 --exact
+20:27:07 find role checkbox check --name Agree\ to\ terms --exact
+20:27:08 find role button click --name Log\ in --exact
+20:27:08 find label Account fill ctrip_user@example.com --exact
+20:27:08 find label Password fill '' --exact
+20:27:08 find role button click --name Log\ in --exact
+20:27:08 find label Account fill ctrip_user --exact
+20:27:08 find label Password fill Travel1234 --exact
+20:27:09 find role button click --name Log\ in --exact
+20:27:09 find role button click --name My\ account --exact
+20:27:09 find role menuitem click --name Log\ out --exact
+20:27:09 find role link click --name Log\ in --exact
+20:27:09 find label Account fill 13800000010 --exact
+20:27:09 find label Password fill Travel1234 --exact
+20:27:10 find role checkbox check --name Agree\ to\ terms --exact
+20:27:10 find role button click --name Log\ in --exact
+20:27:10 find role button click --name My\ account --exact
+20:27:10 find role menuitem click --name Log\ out --exact
+20:27:10 find role link click --name Log\ in --exact
+20:27:10 find role link click --name Verification\ code\ login --exact
+20:27:10 find role button click --name Send\ code --exact
+20:27:11 find label Mobile\ number fill 13800000041 --exact
+20:27:11 find role button click --name Send\ code --exact
+20:27:11 find role checkbox check --name Agree\ to\ terms --exact
+20:27:11 find role button click --name Log\ in --exact
+20:27:11 find label Verification\ code fill 000000 --exact
+20:27:11 find role button click --name Log\ in --exact
+20:27:12 find label Verification\ code fill 123456 --exact
+20:27:12 uncheck @e4401
+20:27:12 find role button click --name Log\ in --exact
+20:27:12 find role link click --name Password\ login --exact
+20:27:35 scroll up 2000
+20:27:36 find role link click --name Password\ login --exact
+20:27:36 find role button click --name Free\ registration --exact
+20:27:36 find role button click --name Decline --exact
+20:28:04 find role link click --name Ctrip\ Travel --exact
+20:28:05 find role link click --name Log\ in --exact
+20:28:05 find label Account fill ctrip_contact_search@example.com --exact
+20:28:05 find label Password fill Travel1234 --exact
+20:28:05 find role checkbox check --name Agree\ to\ terms --exact
+20:28:05 find role button click --name Log\ in --exact
+20:28:05 find role button click --name My\ account --exact
+20:28:05 find role link click --name Personal\ center --exact
+20:28:06 find role button click --name Common\ information --exact
+20:28:06 find role link click --name Contacts --exact
+20:28:06 find label Contact\ name fill Zhang\ San --exact
+20:28:06 find role button click --name Search\ contacts --exact
+20:28:06 find label Contact\ name fill Absent\ Contact\ 1203 --exact
+20:28:06 find role button click --name Search\ contacts --exact
+20:28:07 find role button click --name My\ account --exact
+20:28:07 find role menuitem click --name Log\ out --exact
+20:28:07 find role link click --name Log\ in --exact
+20:28:07 find label Account fill ctrip_invoice_search@example.com --exact
+20:28:07 find label Password fill Travel1234 --exact
+20:28:07 find role checkbox check --name Agree\ to\ terms --exact
+20:28:08 find role button click --name Log\ in --exact
+20:28:08 find role button click --name My\ account --exact
+20:28:08 find role link click --name Personal\ center --exact
+20:28:08 find role button click --name Common\ information --exact
+20:28:08 find role link click --name Invoice\ titles --exact
+20:28:08 find label Search\ invoice\ titles fill Shanghai\ Example --exact
+20:28:08 find role button click --name Search --exact
+20:28:09 find label Search\ invoice\ titles fill Absent\ Invoice\ 1203 --exact
+20:28:09 find role button click --name Search --exact
+20:28:09 find role button click --name My\ account --exact
+20:28:09 find role menuitem click --name Log\ out --exact
+20:28:33 find role button click --name Flights --exact
+20:28:33 find role button click --name More\ services --exact
+20:28:34 find role button click --name Domestic\ airport\ directory --exact
+20:28:34 find role button click --name A --exact
+20:28:34 find role button click --name B --exact
+20:28:34 find role button click --name C --exact
+20:28:34 find role button click --name D --exact
+20:28:34 find role button click --name E --exact
+20:28:34 find role button click --name F --exact
+20:28:35 find role button click --name G --exact
+20:28:35 find role button click --name H --exact
+20:28:35 find role button click --name I --exact
+20:28:35 find role button click --name J --exact
+20:28:35 find role button click --name K --exact
+20:28:35 find role button click --name L --exact
+20:28:36 find role button click --name M --exact
+20:28:36 find role button click --name N --exact
+20:28:36 find role button click --name O --exact
+20:28:36 find role button click --name P --exact
+20:28:36 find role button click --name Q --exact
+20:28:36 find role button click --name R --exact
+20:28:37 find role button click --name S --exact
+20:28:37 find role button click --name T --exact
+20:28:37 find role button click --name U --exact
+20:28:37 find role button click --name V --exact
+20:28:37 find role button click --name W --exact
+20:28:37 find role button click --name X --exact
+20:28:38 find role button click --name Y --exact
+20:28:38 find role button click --name Z --exact
+20:28:38 find role button click --name C --exact
+20:28:38 back
+20:28:39 find role link click --name Ctrip\ Travel --exact
+20:28:39 set viewport 390 844
+20:28:40 set viewport 1280 577
+20:29:19 find role button click --name Search\ flights --exact
+20:29:19 find label Departure\ date fill 2026-07-22 --exact
+20:29:19 find role button click --name Update\ results --exact
+20:29:20 find label Departure\ date fill 2026-07-21 --exact
+20:29:20 find role button click --name Update\ results --exact
+20:29:20 find role button click --name My\ account --exact
+20:29:20 find role menuitem click --name Log\ out --exact
+20:29:20 find role link click --name Log\ in --exact
+20:29:21 find label Account fill ctrip_user@example.com --exact
+20:29:21 find label Password fill Travel1234 --exact
+20:29:21 find role checkbox check --name Agree\ to\ terms --exact
+20:29:21 find role button click --name Log\ in --exact
+20:29:21 find role button click --name Search\ flights --exact
+20:29:21 click @e5389
+20:29:22 click @e5400
+20:29:22 find role checkbox click --name Combo\ insurance --exact
+20:29:22 find role checkbox click --name Combo\ insurance --exact
+20:29:22 find role checkbox click --name Extra\ 10\ kg --exact
+20:29:22 find role checkbox click --name Extra\ 10\ kg --exact
+20:29:23 find label Full\ name fill Wang\ Wu --exact
+20:29:23 find label ID\ number fill 110101199001011237 --exact
+20:29:23 find role textbox click --name Contact\ mobile --exact
+20:29:23 find label Contact\ mobile fill 13800000014 --exact
+20:29:23 find role textbox click --name Full\ name --exact
+20:29:48 scroll up 2000
+20:29:48 find role textbox click --name Full\ name --exact
+20:29:48 find role link click --name Flight\ results --exact
+20:29:49 back
+20:29:50 find role button click --name My\ account --exact
+20:29:50 find role menuitem click --name Log\ out --exact
+20:29:50 find role link click --name Log\ in --exact
+20:29:50 find label Account fill ctrip_order_read@example.com --exact
+20:29:50 find label Password fill Travel1234 --exact
+20:29:51 find role checkbox check --name Agree\ to\ terms --exact
+20:29:51 find role button click --name Log\ in --exact
+20:29:51 find role button click --name My\ account --exact
+20:29:51 find role link click --name Orders --exact
+20:29:51 click @e5610
+20:29:51 find role button click --name Cancel\ order --exact
+20:29:52 find role button click --name Keep\ order --exact
+20:29:52 find role button click --name My\ account --exact
+20:29:52 find role menuitem click --name Log\ out --exact
+20:29:52 find role link click --name Log\ in --exact
+20:29:52 find label Account fill ctrip_traveler_edit@example.com --exact
+20:29:52 find label Password fill Travel1234 --exact
+20:29:53 find role checkbox check --name Agree\ to\ terms --exact
+20:29:53 find role button click --name Log\ in --exact
+20:29:53 find role button click --name My\ account --exact
+20:29:53 find role link click --name Personal\ center --exact
+20:29:53 find role button click --name Common\ information --exact
+20:29:53 find role link click --name Travelers --exact
+20:29:53 find role button click --name Add\ traveler --exact
+20:29:54 find label Full\ name fill Original\ Traveler --exact
+20:29:54 find label ID\ number fill 110101199001011237 --exact
+20:29:54 find role button click --name Save\ traveler --exact
+20:29:54 find label Traveler\ name fill Original\ Traveler --exact
+20:29:54 find role button click --name Search\ travelers --exact
+20:29:54 find role button click --name Edit --exact
+20:29:55 find label Full\ name fill Updated\ Traveler --exact
+20:29:55 find role button click --name Save\ traveler --exact
+20:29:55 reload
+20:30:23 find label Traveler\ name fill Updated\ Traveler --exact
+20:30:23 find role button click --name Search\ travelers --exact
+20:30:23 find label Traveler\ name fill '' --exact
+20:30:23 find role button click --name Search\ travelers --exact
+20:30:23 find role button click --name Add\ traveler --exact
+20:30:23 find label Full\ name fill Dogfood\ Keep\ A --exact
+20:30:24 find label ID\ number fill 110101199001011237 --exact
+20:30:24 find role button click --name Save\ traveler --exact
+20:30:24 click @e5701
+20:30:24 find role button click --name Keep\ traveler --exact
+20:30:24 reload
+20:30:25 find role button click --name My\ account --exact
+20:30:25 find role menuitem click --name Log\ out --exact
+20:30:25 find role link click --name Log\ in --exact
+20:30:25 find label Account fill ctrip_contact_batch_1@example.com --exact
+20:30:25 find label Password fill Travel1234 --exact
+20:30:25 find role checkbox check --name Agree\ to\ terms --exact
+20:30:25 find role button click --name Log\ in --exact
+20:30:26 find role button click --name My\ account --exact
+20:30:26 find role link click --name Personal\ center --exact
+20:30:26 find role button click --name Common\ information --exact
+20:30:26 find role link click --name Contacts --exact
+20:30:26 find role button click --name Add\ contact --exact
+20:30:26 fill @e5753 Dogfood\ Contact\ Batch\ A
+20:30:27 find label Mobile\ number fill 13800000017 --exact
+20:30:27 find label Email fill dogfood.batch@example.com --exact
+20:30:27 find role button click --name Save\ contact --exact
+20:30:27 find role button click --name Add\ contact --exact
+20:30:27 fill @e5765 Dogfood\ Contact\ Batch\ B
+20:30:27 find label Mobile\ number fill 13800000017 --exact
+20:30:28 find label Email fill dogfood.batch@example.com --exact
+20:30:28 find role button click --name Save\ contact --exact
+20:30:28 find role button click --name Add\ contact --exact
+20:30:28 fill @e5780 Dogfood\ Contact\ Keep
+20:30:28 find label Mobile\ number fill 13800000017 --exact
+20:30:28 find label Email fill dogfood.batch@example.com --exact
+20:30:29 find role button click --name Save\ contact --exact
+20:30:29 find role checkbox click --name Dogfood\ Contact\ Batch\ A --exact
+20:30:29 find role checkbox click --name Dogfood\ Contact\ Batch\ B --exact
+20:30:29 scroll up 2000
+20:30:30 click @e5797
+20:30:30 find role button click --name Confirm\ deletion --exact
+20:30:30 reload
+20:30:30 find role button click --name My\ account --exact
+20:30:30 find role menuitem click --name Log\ out --exact
+20:30:30 find role link click --name Log\ in --exact
+20:30:31 find label Account fill ctrip_invoice_batch@example.com --exact
+20:30:31 find label Password fill Travel1234 --exact
+20:30:31 find role checkbox check --name Agree\ to\ terms --exact
+20:30:31 find role button click --name Log\ in --exact
+20:30:31 find role button click --name My\ account --exact
+20:30:31 find role link click --name Personal\ center --exact
+20:30:32 find role button click --name Common\ information --exact
+20:30:32 find role link click --name Invoice\ titles --exact
+20:30:32 find role button click --name Add\ invoice\ title --exact
+20:30:32 find label Invoice\ title fill Dogfood\ Invoice\ Batch\ A --exact
+20:30:32 find label Taxpayer\ ID fill 91310000123456789B --exact
+20:30:32 find role button click --name Save --exact
+20:30:33 find role button click --name Add\ invoice\ title --exact
+20:30:33 find label Invoice\ title fill Dogfood\ Invoice\ Batch\ B --exact
+20:30:33 find label Taxpayer\ ID fill 91310000123456789B --exact
+20:30:33 find role button click --name Save --exact
+20:30:33 find role button click --name Add\ invoice\ title --exact
+20:30:33 find label Invoice\ title fill Dogfood\ Invoice\ Keep --exact
+20:30:34 find label Taxpayer\ ID fill 91310000123456789B --exact
+20:30:34 find role button click --name Save --exact
+20:30:34 find role checkbox click --name Dogfood\ Invoice\ Batch\ A --exact
+20:30:34 find role checkbox click --name Dogfood\ Invoice\ Batch\ B --exact
+20:30:34 scroll up 2000
+20:30:35 click @e5858
+20:30:35 find role button click --name Confirm\ deletion --exact
+20:30:35 reload
+20:31:08 find role button click --name My\ account --exact
+20:31:08 find role menuitem click --name Log\ out --exact
+20:31:08 find role link click --name Log\ in --exact
+20:31:08 find role button click --name Free\ registration --exact
+20:31:08 find role button click --name Agree\ and\ continue --exact
+20:31:08 find label Mobile\ number fill 13912030945 --exact
+20:31:09 find role button click --name Send\ code --exact
+20:31:09 find label Verification\ code fill 123456 --exact
+20:31:09 find role button click --name Next,\ set\ password --exact
+20:31:09 find label Password fill 1234567 --exact
+20:31:09 find label Confirm\ password fill 1234567 --exact
+20:31:09 find role button click --name Complete\ registration --exact
+20:31:10 find label Password fill Travel1234 --exact
+20:31:10 find label Confirm\ password fill Travel1234 --exact
+20:31:10 find role button click --name Complete\ registration --exact
+20:31:10 find label Account fill 13912030945 --exact
+20:31:10 find label Password fill Travel1234 --exact
+20:31:10 find role checkbox check --name Agree\ to\ terms --exact
+20:31:10 find role button click --name Log\ in --exact
+20:31:11 find role button click --name My\ account --exact
+20:31:11 find role menuitem click --name Log\ out --exact
+20:31:11 find role link click --name Log\ in --exact
+20:31:11 find label Account fill ctrip_status_history_use@example.com --exact
+20:31:11 find label Password fill Travel1234 --exact
+20:31:11 find role checkbox check --name Agree\ to\ terms --exact
+20:31:12 find role button click --name Log\ in --exact
+20:31:12 find role button click --name Flights --exact
+20:31:12 find role link click --name Flight\ status --exact
+20:31:12 fill @e5920 JD5162
+20:31:12 find role button click --name Search --exact
+20:31:12 find role link click --name Home --exact
+20:31:13 find role button click --name Flights --exact
+20:31:13 find role link click --name Flight\ status --exact
+20:31:13 find role button click --name JD5162 --exact
+20:31:13 fill @e5943 NO-FLIGHT@
+20:31:13 find role button click --name Search --exact
+20:32:22 find role button click --name My\ account --exact
+20:32:23 find role menuitem click --name Log\ out --exact
+20:32:23 set viewport 1440 1000
+20:32:23 find role radio click --name Round\ trip --exact
+20:32:24 find role textbox click --name Return\ date --exact
+20:32:25 find role button click --name 2026-07-25 --exact
+20:32:25 scroll up 2000
+20:32:26 find role textbox click --name Departure\ date --exact
+20:32:28 find role button click --name 2026-07-28 --exact
+20:32:28 scroll up 2000
+20:32:31 find role radio click --name One\ way --exact
+20:32:31 find role textbox click --name Departure\ date --exact
+20:32:32 find role button click --name 2026-07-21 --exact
+20:32:32 find role link click --name Log\ in --exact
+20:32:32 find label Account fill ctrip_personal_read@example.com --exact
+20:32:32 find label Password fill Travel1234 --exact
+20:32:32 find role checkbox check --name Agree\ to\ terms --exact
+20:32:32 find role button click --name Log\ in --exact
+20:32:33 find role button click --name My\ account --exact
+20:32:33 find role link click --name Personal\ center --exact
+20:32:33 find role button click --name Common\ information --exact
+20:32:33 find role link click --name Travelers --exact
+20:32:33 find label Traveler\ name fill Dogfood\ Double\ Video --exact
+20:32:33 find role button click --name Search\ travelers --exact
+20:32:34 find label Traveler\ name fill Dogfood\ Double\ Visible --exact
+20:32:34 find role button click --name Search\ travelers --exact
+20:32:35 find role button click --name Add\ traveler --exact
+20:32:36 type @e6108 Dogfood\ Double\ Visible
+20:32:36 type @e6109 110101199001011237
+20:32:38 dblclick @e6110
+20:32:39 reload
+20:32:39 find label Traveler\ name fill Dogfood\ Double\ Visible --exact
+20:32:39 find role button click --name Search\ travelers --exact
+20:32:41 set viewport 1280 577
+20:35:31 find role button click --name My\ account --exact
+20:35:31 find role menuitem click --name Log\ out --exact
