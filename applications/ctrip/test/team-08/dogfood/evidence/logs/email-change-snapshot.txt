@@ -1,0 +1,50 @@
+- link "Skip to content" [ref=e2776]
+- generic
+  - banner
+    - navigation "Global navigation" [ref=e2865]
+      - link "Ctrip Travel" [ref=e2871]
+        - StaticText "Ctrip Travel"
+      - generic
+        - StaticText "⌕"
+        - searchbox "Search" [ref=e2878]
+      - button "Flights" [expanded=false, ref=e2879]
+      - button "More services" [expanded=false, ref=e2880]
+      - button "My account" [expanded=false, ref=e2881]
+  - main
+    - link "Personal center" [ref=e2866]
+    - StaticText "Account security"
+    - heading "Account security" [level=1, ref=e2867]
+    - paragraph
+      - StaticText "Change your password regularly."
+    - region "Login password" [ref=e2868]
+      - heading "Login password" [level=2, ref=e2872]
+      - paragraph
+        - StaticText "Use a password that is hard to guess."
+      - button "Change" [ref=e2873]
+    - region "Bound phone" [ref=e2869]
+      - heading "Bound phone" [level=2, ref=e2874]
+      - paragraph
+        - StaticText "138****0013"
+      - button "Change" [ref=e2875]
+    - region "Bound email" [ref=e2870]
+      - heading "Bound email" [level=2, ref=e2876]
+      - paragraph
+        - StaticText "Email address on file"
+      - button "Change" [ref=e2877]
+      - region "Verify current email" [ref=e2890]
+        - heading "Verify current email" [level=3, ref=e2891]
+        - paragraph
+          - StaticText "Current email: "
+          - strong
+            - StaticText "c***@example.com"
+        - button "Send verification code" [ref=e2892]
+        - LabelText
+          - StaticText "Verification code"
+        - textbox "Verification code" [ref=e2893]
+        - button "Next, verify new email" [ref=e2894]
+        - button "Cancel" [ref=e2895]
+  - contentinfo
+    - strong
+      - StaticText "Ctrip Travel"
+    - StaticText "Flights · Orders · Traveler information · Airport guidance"
+    - StaticText "Business date 2026-07-19 · Times shown in Asia/Shanghai"

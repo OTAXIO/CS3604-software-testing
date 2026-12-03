@@ -1,0 +1,42 @@
+- link "Skip to content" [ref=e2776]
+- generic
+  - banner
+    - navigation "Global navigation" [ref=e2817]
+      - link "Ctrip Travel" [ref=e2820]
+        - StaticText "Ctrip Travel"
+      - generic
+        - StaticText "⌕"
+        - searchbox "Search" [ref=e2823]
+      - button "Flights" [expanded=false, ref=e2824]
+      - button "More services" [expanded=false, ref=e2825]
+      - button "My account" [expanded=false, ref=e2826]
+  - main
+    - link "Personal center" [ref=e2818]
+    - StaticText "My information"
+    - heading "My information" [level=1, ref=e2819]
+    - generic
+      - heading "Profile details" [level=2, ref=e2821]
+      - button "Edit" [ref=e2822]
+      - StaticText "Mobile"
+      - strong
+        - StaticText "138****0013"
+      - StaticText "Email"
+      - strong
+        - StaticText "c***@example.com"
+      - StaticText "Nickname"
+      - strong
+        - StaticText "Profile Reader"
+      - StaticText "Real name"
+      - strong
+        - StaticText "Li Ming"
+      - StaticText "Gender"
+      - strong
+        - StaticText "Male"
+      - StaticText "Date of birth"
+      - strong
+        - StaticText "1990-01-01"
+  - contentinfo
+    - strong
+      - StaticText "Ctrip Travel"
+    - StaticText "Flights · Orders · Traveler information · Airport guidance"
+    - StaticText "Business date 2026-07-19 · Times shown in Asia/Shanghai"

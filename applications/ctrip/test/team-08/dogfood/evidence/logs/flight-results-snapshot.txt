@@ -1,0 +1,114 @@
+- link "Skip to content" [ref=e135]
+- generic
+  - banner
+    - navigation "Global navigation" [ref=e386]
+      - link "Ctrip Travel" [ref=e392]
+        - StaticText "Ctrip Travel"
+      - generic
+        - StaticText "⌕"
+        - searchbox "Search" [ref=e416]
+      - button "Flights" [expanded=false, ref=e417]
+      - button "More services" [expanded=false, ref=e418]
+      - button "My account" [expanded=false, ref=e419]
+  - main
+    - link "Home" [ref=e387]
+    - StaticText "Flight results"
+    - heading "Flight results" [level=1, ref=e388]
+    - paragraph
+      - StaticText "Chengdu to Guangzhou · 2026-07-21 · Economy"
+    - region "Search criteria" [ref=e389]
+      - LabelText
+        - StaticText "Origin"
+      - textbox "Origin" [ref=e393]: Chengdu
+        - StaticText "Chengdu"
+      - LabelText
+        - StaticText "Destination"
+      - textbox "Destination" [ref=e394]: Guangzhou
+        - StaticText "Guangzhou"
+      - LabelText
+        - StaticText "Departure date"
+      - textbox "Departure date" [ref=e395]: 2026-07-21
+        - StaticText "2026-07-21"
+      - LabelText
+        - StaticText "Cabin class"
+      - combobox "Cabin class" [expanded=false, ref=e396]: Economy
+        - MenuListPopup
+          - option "Economy" [selected, ref=e423]
+          - option "Business" [ref=e424]
+          - option "First" [ref=e425]
+      - button "Update results" [ref=e397]
+      - button "Search flights" [ref=e398]
+    - region "Date bar" [ref=e390]
+      - button "2026-07-19" [ref=e399]
+      - button "2026-07-20" [ref=e400]
+      - button "2026-07-21" [ref=e401]
+      - button "2026-07-22" [ref=e402]
+      - button "2026-07-23" [ref=e403]
+      - button "2026-07-24" [ref=e404]
+      - button "More dates" [ref=e405]
+      - button "Next week" [ref=e406]
+    - complementary "Filters"
+      - heading "Filter flights" [level=2, ref=e407]
+      - heading "STOPS" [level=3, ref=e408]
+      - checkbox "Nonstop only" [checked=false, ref=e409]
+      - heading "AIRLINE" [level=3, ref=e410]
+      - LabelText
+        - StaticText "Airline"
+      - combobox "Airline" [expanded=false, ref=e411]: All airlines
+        - MenuListPopup
+          - option "All airlines" [selected, ref=e426]
+          - option "China Southern" [ref=e427]
+          - option "China Eastern" [ref=e428]
+          - option "Other airline" [ref=e429]
+      - heading "SORT BY" [level=3, ref=e412]
+      - button "Price: low to high" [ref=e413]
+      - button "On-time: high to low" [ref=e414]
+      - button "Departure: earliest first" [ref=e415]
+      - paragraph
+        - StaticText "Time and airport filters are available in the full search experience."
+    - region "Flight list" [ref=e391]
+      - list
+        - listitem "Flight CZ3401" [level=1, ref=e420]
+          - StaticText "CZ3401"
+          - StaticText "China Southern"
+          - StaticText "11:00"
+          - StaticText "›"
+          - StaticText "13:40"
+          - StaticText "Chengdu → Guangzhou"
+          - StaticText "nonstop"
+          - StaticText "On-time 95%"
+          - StaticText "China Southern"
+          - StaticText "¥320"
+          - StaticText "from · taxes ¥70"
+          - button "Show fares" [ref=e430] hint="in:CZ3401 China Southern 11:00 13:40 Chengdu → G"
+        - listitem "Flight JD5162" [level=1, ref=e421]
+          - StaticText "JD5162"
+          - StaticText "Other airline"
+          - StaticText "09:00"
+          - StaticText "›"
+          - StaticText "11:40"
+          - StaticText "Chengdu → Guangzhou"
+          - StaticText "stopover"
+          - StaticText "On-time 88%"
+          - StaticText "Other airline"
+          - StaticText "¥460"
+          - StaticText "from · taxes ¥70"
+          - button "Show fares" [ref=e431] hint="in:JD5162 Other airline 09:00 11:40 Chengdu → Gu"
+        - listitem "Flight MU5234" [level=1, ref=e422]
+          - StaticText "MU5234"
+          - StaticText "Other airline"
+          - StaticText "07:30"
+          - StaticText "›"
+          - StaticText "10:10"
+          - StaticText "Chengdu → Guangzhou"
+          - StaticText "nonstop"
+          - StaticText "On-time 91%"
+          - StaticText "Other airline"
+          - StaticText "¥580"
+          - StaticText "from · taxes ¥70"
+          - button "Show fares" [ref=e432] hint="in:MU5234 Other airline 07:30 10:10 Chengdu → Gu"
+  - contentinfo
+    - strong
+      - StaticText "Ctrip Travel"
+    - StaticText "Flights · Orders · Traveler information · Airport guidance"
+    - StaticText "Business date 2026-07-19 · Times shown in Asia/Shanghai"

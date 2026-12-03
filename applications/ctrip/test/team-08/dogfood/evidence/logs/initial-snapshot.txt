@@ -1,0 +1,82 @@
+- link "Skip to content" [ref=e1]
+- generic
+  - banner
+    - navigation "Global navigation" [ref=e2]
+      - link "Ctrip Travel" [ref=e3]
+        - StaticText "Ctrip Travel"
+      - generic
+        - StaticText "⌕"
+        - searchbox "Search" [ref=e12]
+      - button "Flights" [expanded=false, ref=e13]
+      - button "More services" [expanded=false, ref=e14]
+      - link "Log in and Register" [ref=e4]
+      - link "Log in" [ref=e5]
+      - link "Register" [ref=e6]
+  - main
+    - generic
+      - StaticText "CTRIP TRAVEL SERVICES"
+      - heading "Ctrip Travel" [level=1, ref=e15]
+      - paragraph
+        - StaticText "Book flights across China and beyond, manage every journey and keep your travel details in one place."
+    - generic
+      - region "Flight search" [ref=e7]
+        - radiogroup "Trip type"
+          - radio "One way" [checked=true, ref=e23]
+          - radio "Round trip" [checked=false, ref=e24]
+          - radio "Multi-city" [checked=false, ref=e25]
+        - checkbox "Traveling with children" [checked=false, ref=e16]
+        - LabelText
+          - StaticText "Cabin class"
+        - combobox "Cabin class" [expanded=false, ref=e17]: Economy
+          - MenuListPopup
+            - option "Economy" [selected, ref=e30]
+            - option "Business" [ref=e31]
+            - option "First" [ref=e32]
+        - LabelText
+          - StaticText "Origin"
+        - textbox "Origin" [ref=e26]: Chengdu (CTU)
+          - StaticText "Chengdu (CTU)"
+        - LabelText
+          - StaticText "Destination"
+        - textbox "Destination" [ref=e27]: Guangzhou (CAN)
+          - StaticText "Guangzhou (CAN)"
+        - LabelText
+          - StaticText "Departure date"
+        - textbox "Departure date" [ref=e28]: 2026-07-21
+          - StaticText "2026-07-21"
+        - LabelText
+          - StaticText "Round trip"
+        - button "Add return" [ref=e29]
+        - button "Swap cities" [ref=e18]
+        - button "City selection" [ref=e19]
+        - StaticText "Cabin preference is retained in your flight results."
+        - button "Search flights" [ref=e20]
+      - region "Search history" [ref=e8]
+        - heading "Search history" [level=3, ref=e21]
+        - button "Chengdu - Guangzhou" [ref=e22]
+    - article
+      - heading "Live journey tools" [level=3, ref=e9]
+      - paragraph
+        - StaticText "Check flight status, ground services and airport guidance before you travel."
+    - article
+      - heading "Reusable traveler details" [level=3, ref=e10]
+      - paragraph
+        - StaticText "Save travelers, addresses, contacts and invoice titles for faster booking."
+    - article
+      - heading "Book with confidence" [level=3, ref=e11]
+      - paragraph
+        - StaticText "Clear fares, optional services and a simulated cashier for complete order flows."
+    - strong
+      - StaticText "24/7 itinerary support"
+    - StaticText "Flight changes and order help are always available."
+    - strong
+      - StaticText "Transparent pricing"
+    - StaticText "Taxes and optional services are itemised before you pay."
+    - strong
+      - StaticText "Airport know-how"
+    - StaticText "Weather snapshots, transport options and service hotlines."
+  - contentinfo
+    - strong
+      - StaticText "Ctrip Travel"
+    - StaticText "Flights · Orders · Traveler information · Airport guidance"
+    - StaticText "Business date 2026-07-19 · Times shown in Asia/Shanghai"

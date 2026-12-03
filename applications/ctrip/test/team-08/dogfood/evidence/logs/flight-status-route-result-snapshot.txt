@@ -1,0 +1,73 @@
+- link "Skip to content" [ref=e3002]
+- generic
+  - banner
+    - navigation "Global navigation" [ref=e3015]
+      - link "Ctrip Travel" [ref=e3020]
+        - StaticText "Ctrip Travel"
+      - generic
+        - StaticText "⌕"
+        - searchbox "Search" [ref=e3023]
+      - button "Flights" [expanded=false, ref=e3024]
+      - button "More services" [expanded=false, ref=e3025]
+      - button "My account" [expanded=false, ref=e3026]
+  - main
+    - link "Home" [ref=e3016]
+    - StaticText "Flight status"
+    - heading "Flight status" [level=1, ref=e3017]
+    - paragraph
+      - StaticText "Deterministic flight observations and ground-service details."
+    - region "Flight status search" [ref=e3018]
+      - radiogroup "Search by"
+        - radio "Flight number" [checked=false, ref=e3027]
+        - radio "Route" [checked=true, ref=e3028]
+      - LabelText
+        - StaticText "Origin"
+      - textbox "Origin" [ref=e3053]: Shanghai
+        - StaticText "Shanghai"
+      - LabelText
+        - StaticText "Destination"
+      - textbox "Destination" [ref=e3054]: Beijing
+        - StaticText "Beijing"
+      - LabelText
+        - StaticText "Departure date"
+      - textbox "Departure date" [ref=e3055]: 2026-07-21
+        - StaticText "2026-07-21"
+      - button "Swap cities" [ref=e3056]
+      - button "Search" [ref=e3021]
+    - region "Flight status results" [ref=e3059]
+      - heading "Flight status results" [level=2, ref=e3060]
+      - StaticText "1 record(s)"
+      - list
+        - listitem "Record MU5234 2026-07-21 Shanghai - Beijing" [level=1, ref=e3063]
+          - StaticText "MU5234"
+          - StaticText "China Eastern"
+          - StaticText "Shanghai → Beijing"
+          - StaticText "Scheduled"
+          - StaticText "Departure"
+          - strong
+            - StaticText "09:00"
+          - StaticText "Arrival"
+          - strong
+            - StaticText "11:30"
+          - StaticText "Date"
+          - strong
+            - StaticText "2026-07-21"
+          - StaticText "Status"
+          - strong
+            - StaticText "Scheduled"
+          - StaticText "Check-in"
+          - strong
+            - StaticText "F08-F16"
+          - StaticText "Gate"
+          - strong
+            - StaticText "C05"
+    - region "Search history" [ref=e3019]
+      - heading "Search history" [level=2, ref=e3022]
+      - button "Clear history" [ref=e3042]
+      - button "Shanghai - Beijing" [ref=e3061]
+      - button "JD5162" [ref=e3062]
+  - contentinfo
+    - strong
+      - StaticText "Ctrip Travel"
+    - StaticText "Flights · Orders · Traveler information · Airport guidance"
+    - StaticText "Business date 2026-07-19 · Times shown in Asia/Shanghai"

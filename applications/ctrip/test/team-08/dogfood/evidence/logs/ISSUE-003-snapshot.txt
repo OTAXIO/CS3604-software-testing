@@ -1,0 +1,53 @@
+- link "Skip to content" [ref=e3093]
+- generic
+  - banner
+    - navigation "Global navigation" [ref=e4207]
+      - link "Ctrip Travel" [ref=e4210]
+        - StaticText "Ctrip Travel"
+      - generic
+        - StaticText "⌕"
+        - searchbox "Search" [ref=e4214]
+      - button "Flights" [expanded=false, ref=e4215]
+      - button "More services" [expanded=false, ref=e4216]
+      - link "Log in and Register" [ref=e4211]
+      - link "Log in" [ref=e4212]
+      - link "Register" [ref=e4213]
+  - main
+    - link "Airport guide" [ref=e4208]
+    - StaticText "Beijing Capital Airport"
+    - heading "Beijing Capital Airport" [level=1, ref=e4209]
+    - paragraph
+      - StaticText "Beijing · Airport information"
+    - generic
+      - tablist "Airport information"
+        - tab "Overview" [selected, ref=e4217]
+        - tab "Transportation" [ref=e4218]
+        - tab "Phone numbers" [ref=e4219]
+      - region "Airport overview" [ref=e4220]
+        - heading "Airport overview" [level=2, ref=e4221]
+        - paragraph
+          - StaticText "China's first national gateway."
+        - paragraph
+          - StaticText "Beijing Capital Airport is located in Beijing and operates 3 runways."
+        - generic
+          - StaticText "Location"
+          - strong
+            - StaticText "Beijing"
+        - generic
+          - StaticText "Runways"
+          - strong
+            - StaticText "3 runways"
+        - generic
+          - StaticText "Character"
+          - strong
+            - StaticText "China's first national gateway"
+        - heading "Travel snapshot" [level=2, ref=e4222]
+        - StaticText "-5°C to 3°C"
+        - StaticText "Beijing weather reference"
+        - paragraph
+          - StaticText "Supplied snapshot, not a live weather lookup."
+  - contentinfo
+    - strong
+      - StaticText "Ctrip Travel"
+    - StaticText "Flights · Orders · Traveler information · Airport guidance"
+    - StaticText "Business date 2026-07-19 · Times shown in Asia/Shanghai"

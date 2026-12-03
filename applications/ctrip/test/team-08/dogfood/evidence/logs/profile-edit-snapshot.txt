@@ -1,0 +1,62 @@
+- link "Skip to content" [ref=e2776]
+- generic
+  - banner
+    - navigation "Global navigation" [ref=e2981]
+      - link "Ctrip Travel" [ref=e2984]
+        - StaticText "Ctrip Travel"
+      - generic
+        - StaticText "⌕"
+        - searchbox "Search" [ref=e2988]
+      - button "Flights" [expanded=false, ref=e2989]
+      - button "More services" [expanded=false, ref=e2990]
+      - button "My account" [expanded=false, ref=e2991]
+  - main
+    - link "Personal center" [ref=e2982]
+    - StaticText "My information"
+    - heading "My information" [level=1, ref=e2983]
+    - generic
+      - heading "Profile details" [level=2, ref=e2985]
+      - button "Edit" [ref=e2986]
+      - StaticText "Mobile"
+      - strong
+        - StaticText "138****0027"
+      - StaticText "Email"
+      - strong
+        - StaticText "c***@example.com"
+      - StaticText "Nickname"
+      - strong
+        - StaticText "Profile Edit"
+      - StaticText "Real name"
+      - strong
+        - StaticText "—"
+      - StaticText "Gender"
+      - strong
+        - StaticText "—"
+      - StaticText "Date of birth"
+      - strong
+        - StaticText "—"
+    - region "Edit profile" [ref=e2987]
+      - heading "Edit profile" [level=2, ref=e2992]
+      - LabelText
+        - StaticText "Nickname"
+      - textbox "Nickname" [ref=e2993]: Profile Edit
+        - StaticText "Profile Edit"
+      - LabelText
+        - StaticText "Real name"
+      - textbox "Real name" [ref=e2994]
+      - LabelText
+        - StaticText "Gender"
+      - combobox "Gender" [expanded=false, ref=e2995]: Male
+        - MenuListPopup
+          - option "Male" [selected, ref=e2999]
+          - option "Female" [ref=e3000]
+      - LabelText
+        - StaticText "Date of birth"
+      - textbox "Date of birth" [ref=e2996]
+      - button "Save" [ref=e2997]
+      - button "Cancel" [ref=e2998]
+  - contentinfo
+    - strong
+      - StaticText "Ctrip Travel"
+    - StaticText "Flights · Orders · Traveler information · Airport guidance"
+    - StaticText "Business date 2026-07-19 · Times shown in Asia/Shanghai"

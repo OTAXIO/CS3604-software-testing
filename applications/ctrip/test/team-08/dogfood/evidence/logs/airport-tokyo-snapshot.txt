@@ -1,0 +1,53 @@
+- link "Skip to content" [ref=e3093]
+- generic
+  - banner
+    - navigation "Global navigation" [ref=e3659]
+      - link "Ctrip Travel" [ref=e3662]
+        - StaticText "Ctrip Travel"
+      - generic
+        - StaticText "⌕"
+        - searchbox "Search" [ref=e3666]
+      - button "Flights" [expanded=false, ref=e3667]
+      - button "More services" [expanded=false, ref=e3668]
+      - link "Log in and Register" [ref=e3663]
+      - link "Log in" [ref=e3664]
+      - link "Register" [ref=e3665]
+  - main
+    - link "Airport guide" [ref=e3660]
+    - StaticText "Hong Kong International Airport"
+    - heading "Hong Kong International Airport" [level=1, ref=e3661]
+    - paragraph
+      - StaticText "Hong Kong · Airport information"
+    - generic
+      - tablist "Airport information"
+        - tab "Overview" [selected, ref=e3669]
+        - tab "Transportation" [ref=e3670]
+        - tab "Phone numbers" [ref=e3671]
+      - region "Airport overview" [ref=e3672]
+        - heading "Airport overview" [level=2, ref=e3673]
+        - paragraph
+          - StaticText "An international gateway connected to the Greater Bay Area.."
+        - paragraph
+          - StaticText "Hong Kong International Airport is located in Hong Kong and operates 3 runways."
+        - generic
+          - StaticText "Location"
+          - strong
+            - StaticText "Hong Kong"
+        - generic
+          - StaticText "Runways"
+          - strong
+            - StaticText "3 runways"
+        - generic
+          - StaticText "Character"
+          - strong
+            - StaticText "An international gateway connected to the Greater Bay Area."
+        - heading "Travel snapshot" [level=2, ref=e3674]
+        - StaticText "-5°C to 3°C"
+        - StaticText "Beijing weather reference"
+        - paragraph
+          - StaticText "Supplied snapshot, not a live weather lookup."
+  - contentinfo
+    - strong
+      - StaticText "Ctrip Travel"
+    - StaticText "Flights · Orders · Traveler information · Airport guidance"
+    - StaticText "Business date 2026-07-19 · Times shown in Asia/Shanghai"

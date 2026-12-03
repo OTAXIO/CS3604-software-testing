@@ -1,0 +1,48 @@
+- link "Skip to content" [ref=e3093]
+- generic
+  - banner
+    - navigation "Global navigation" [ref=e3368]
+      - link "Ctrip Travel" [ref=e3371]
+        - StaticText "Ctrip Travel"
+      - generic
+        - StaticText "⌕"
+        - searchbox "Search" [ref=e3375]
+      - button "Flights" [expanded=false, ref=e3376]
+      - button "More services" [expanded=false, ref=e3377]
+      - link "Log in and Register" [ref=e3372]
+      - link "Log in" [ref=e3373]
+      - link "Register" [ref=e3374]
+  - main
+    - link "Airport guide" [ref=e3369]
+    - StaticText "Beijing Capital Airport"
+    - heading "Beijing Capital Airport" [level=1, ref=e3370]
+    - paragraph
+      - StaticText "Beijing · Airport information"
+    - generic
+      - tablist "Airport information"
+        - tab "Overview" [ref=e3378]
+        - tab "Transportation" [ref=e3379]
+        - tab "Phone numbers" [selected, ref=e3380]
+      - region "Airport services" [ref=e3389]
+        - heading "Airport phone numbers" [level=2, ref=e3390]
+        - list
+          - listitem "Record Medical first aid center" [level=1, ref=e3391]
+            - StaticText "Medical first aid center"
+            - StaticText "Airport service hotline"
+            - strong
+              - StaticText "010-64541100"
+          - listitem "Record Baggage service" [level=1, ref=e3392]
+            - StaticText "Baggage service"
+            - StaticText "Airport service hotline"
+            - strong
+              - StaticText "010-64541000"
+          - listitem "Record Lost and found" [level=1, ref=e3393]
+            - StaticText "Lost and found"
+            - StaticText "Airport service hotline"
+            - strong
+              - StaticText "010-64540900"
+  - contentinfo
+    - strong
+      - StaticText "Ctrip Travel"
+    - StaticText "Flights · Orders · Traveler information · Airport guidance"
+    - StaticText "Business date 2026-07-19 · Times shown in Asia/Shanghai"

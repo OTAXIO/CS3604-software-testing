@@ -1,0 +1,46 @@
+- link "Skip to content" [ref=e5703]
+- generic
+  - banner
+    - navigation "Global navigation" [ref=e5704]
+      - link "Ctrip Travel" [ref=e5708]
+        - StaticText "Ctrip Travel"
+      - generic
+        - StaticText "⌕"
+        - searchbox "Search" [ref=e5713]
+      - button "Flights" [expanded=false, ref=e5714]
+      - button "More services" [expanded=false, ref=e5715]
+      - button "My account" [expanded=false, ref=e5716]
+  - main
+    - link "Home" [ref=e5705]
+    - link "Personal center" [ref=e5706]
+    - StaticText "Travelers"
+    - heading "Travelers" [level=1, ref=e5707]
+    - generic
+      - LabelText
+        - StaticText "Traveler name"
+      - textbox "Traveler name" [ref=e5709]
+      - button "Search travelers" [ref=e5710]
+      - button "Add traveler" [ref=e5711]
+      - region "Traveler list" [ref=e5712]
+        - heading "Traveler list" [level=2, ref=e5717]
+        - button "Delete selected" [ref=e5718]
+        - list
+          - listitem "Record Updated Traveler" [level=1, ref=e5719]
+            - checkbox "Updated Traveler" [checked=false, ref=e5721]
+            - StaticText "Updated Traveler"
+            - generic
+              - StaticText "ID 110101********1237"
+            - button "Edit" [ref=e5722] hint="in:Updated Traveler ID 110101********1237 Delete"
+            - button "Delete" [ref=e5723] hint="in:Updated Traveler ID 110101********1237 Edit"
+          - listitem "Record Dogfood Keep A" [level=1, ref=e5720]
+            - checkbox "Dogfood Keep A" [checked=false, ref=e5724]
+            - StaticText "Dogfood Keep A"
+            - generic
+              - StaticText "ID 110101********1237"
+            - button "Edit" [ref=e5725] hint="in:Dogfood Keep A ID 110101********1237 Delete"
+            - button "Delete" [ref=e5726] hint="in:Dogfood Keep A ID 110101********1237 Edit"
+  - contentinfo
+    - strong
+      - StaticText "Ctrip Travel"
+    - StaticText "Flights · Orders · Traveler information · Airport guidance"
+    - StaticText "Business date 2026-07-19 · Times shown in Asia/Shanghai"

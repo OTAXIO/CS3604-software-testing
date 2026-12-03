@@ -1,0 +1,32 @@
+- link "Skip to content" [ref=e3093]
+- navigation "Global navigation" [ref=e4224]
+  - link "Ctrip Travel" [ref=e4225]
+  - searchbox "Search" [ref=e4234]: Airport guide
+  - button "Flights" [expanded=false, ref=e4235]
+  - button "More services" [expanded=false, ref=e4236]
+  - link "Log in and Register" [ref=e4226]
+  - link "Log in" [ref=e4227]
+  - link "Register" [ref=e4228]
+- heading "Ctrip Travel" [level=1, ref=e4237]
+- region "Flight search" [ref=e4229]
+  - radio "One way" [checked=false, ref=e4261]
+  - radio "Round trip" [checked=false, ref=e4262]
+  - radio "Multi-city" [checked=true, ref=e4263]
+  - checkbox "Traveling with children" [checked=false, ref=e4256]
+  - combobox "Cabin class" [expanded=false, ref=e4257]: Economy
+    - option "Economy" [selected, ref=e4268]
+    - option "Business" [ref=e4269]
+    - option "First" [ref=e4270]
+  - textbox "Origin" [ref=e4264]: Chengdu (CTU)
+  - textbox "Destination" [ref=e4265]: Guangzhou (CAN)
+  - textbox "Departure date" [ref=e4266]: 2026-07-21
+  - button "Add return" [ref=e4267]
+  - button "Swap cities" [ref=e4258]
+  - button "City selection" [ref=e4259]
+  - button "Search flights" [ref=e4260]
+- region "Search history" [ref=e4230]
+  - heading "Search history" [level=3, ref=e4243]
+  - button "Chengdu - Guangzhou" [ref=e4244]
+- heading "Live journey tools" [level=3, ref=e4231]
+- heading "Reusable traveler details" [level=3, ref=e4232]
+- heading "Book with confidence" [level=3, ref=e4233]

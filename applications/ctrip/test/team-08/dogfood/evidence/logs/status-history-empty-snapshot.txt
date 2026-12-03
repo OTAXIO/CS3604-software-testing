@@ -1,0 +1,39 @@
+- link "Skip to content" [ref=e3093]
+- generic
+  - banner
+    - navigation "Global navigation" [ref=e3094]
+      - link "Ctrip Travel" [ref=e3099]
+        - StaticText "Ctrip Travel"
+      - generic
+        - StaticText "⌕"
+        - searchbox "Search" [ref=e3102]
+      - button "Flights" [expanded=false, ref=e3103]
+      - button "More services" [expanded=false, ref=e3104]
+      - button "My account" [expanded=false, ref=e3105]
+  - main
+    - link "Home" [ref=e3095]
+    - StaticText "Flight status"
+    - heading "Flight status" [level=1, ref=e3096]
+    - paragraph
+      - StaticText "Deterministic flight observations and ground-service details."
+    - region "Flight status search" [ref=e3097]
+      - radiogroup "Search by"
+        - radio "Flight number" [checked=true, ref=e3106]
+        - radio "Route" [checked=false, ref=e3107]
+      - LabelText
+        - StaticText "Flight number"
+      - textbox "Flight number" [ref=e3108]
+      - LabelText
+        - StaticText "Departure date"
+      - textbox "Departure date" [ref=e3109]: 2026-07-21
+        - StaticText "2026-07-21"
+      - button "Search" [ref=e3100]
+    - region "Search history" [ref=e3098]
+      - heading "Search history" [level=2, ref=e3101]
+      - paragraph
+        - StaticText "No search history"
+  - contentinfo
+    - strong
+      - StaticText "Ctrip Travel"
+    - StaticText "Flights · Orders · Traveler information · Airport guidance"
+    - StaticText "Business date 2026-07-19 · Times shown in Asia/Shanghai"

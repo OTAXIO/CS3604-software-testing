@@ -1,0 +1,36 @@
+- link "Skip to content" [ref=e2776]
+- generic
+  - banner
+    - navigation "Global navigation" [ref=e2799]
+      - link "Ctrip Travel" [ref=e2802]
+        - StaticText "Ctrip Travel"
+      - generic
+        - StaticText "⌕"
+        - searchbox "Search" [ref=e2806]
+      - button "Flights" [expanded=false, ref=e2807]
+      - button "More services" [expanded=false, ref=e2808]
+      - button "My account" [expanded=false, ref=e2809]
+  - main
+    - link "Home" [ref=e2800]
+    - StaticText "Orders"
+    - heading "Orders" [level=1, ref=e2801]
+    - paragraph
+      - StaticText "View and manage your flight orders."
+    - generic
+      - LabelText
+        - StaticText "Order number"
+      - textbox "Order number" [ref=e2803]
+      - button "Search orders" [ref=e2804]
+      - tablist "Order status"
+        - tab "All orders" [selected, ref=e2810]
+        - tab "Not traveled" [ref=e2811]
+        - tab "Pending payment" [ref=e2812]
+        - tab "Pending review" [ref=e2813]
+      - region "Order list" [ref=e2805]
+        - paragraph
+          - StaticText "No orders found"
+  - contentinfo
+    - strong
+      - StaticText "Ctrip Travel"
+    - StaticText "Flights · Orders · Traveler information · Airport guidance"
+    - StaticText "Business date 2026-07-19 · Times shown in Asia/Shanghai"

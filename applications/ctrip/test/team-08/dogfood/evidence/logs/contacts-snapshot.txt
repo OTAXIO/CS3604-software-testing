@@ -1,0 +1,34 @@
+- link "Skip to content" [ref=e2447]
+- generic
+  - banner
+    - navigation "Global navigation" [ref=e2476]
+      - link "Ctrip Travel" [ref=e2480]
+        - StaticText "Ctrip Travel"
+      - generic
+        - StaticText "⌕"
+        - searchbox "Search" [ref=e2483]
+      - button "Flights" [expanded=false, ref=e2484]
+      - button "More services" [expanded=false, ref=e2485]
+      - button "My account" [expanded=false, ref=e2486]
+  - main
+    - link "Home" [ref=e2477]
+    - link "Personal center" [ref=e2478]
+    - StaticText "Contacts"
+    - heading "Contacts" [level=1, ref=e2479]
+    - generic
+      - generic
+        - LabelText
+          - StaticText "Contact name"
+        - textbox "Contact name" [ref=e2487]
+        - button "Search contacts" [ref=e2488]
+      - button "Add contact" [ref=e2481]
+      - region "Contact list" [ref=e2482]
+        - heading "Contact list" [level=2, ref=e2489]
+        - button "Delete selected" [ref=e2490]
+        - paragraph
+          - StaticText "No contacts found"
+  - contentinfo
+    - strong
+      - StaticText "Ctrip Travel"
+    - StaticText "Flights · Orders · Traveler information · Airport guidance"
+    - StaticText "Business date 2026-07-19 · Times shown in Asia/Shanghai"
